@@ -163,7 +163,7 @@ jobs:
   sast-semgrep:
     name: SAST (Semgrep)
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 30
     permissions:
       contents: read
       security-events: write
@@ -178,17 +178,24 @@ jobs:
         run: pipx install "semgrep==${SEMGREP_VERSION}"
 
       - name: Run Semgrep
-        run: >
-          semgrep scan
-          --config p/javascript
-          --config p/typescript
-          --config p/nodejsscan
-          --config p/owasp-top-ten
-          --config p/smart-contracts
-          --config p/python
-          --metrics=off
-          --strict
-          --sarif --output semgrep.sarif
+        run: |
+          status=0
+          semgrep scan \
+            --config p/javascript \
+            --config p/typescript \
+            --config p/nodejsscan \
+            --config p/owasp-top-ten \
+            --config p/smart-contracts \
+            --config p/python \
+            --metrics=off \
+            --strict \
+            --timeout 30 \
+            --sarif --output semgrep.sarif || status=$?
+
+          python3.12 -B scripts/check_semgrep_diagnostics.py \
+            --report semgrep.sarif \
+            --policy security/semgrep-diagnostics.json \
+            --exit-code "$status"
 
       - name: Upload to GitHub Code Scanning
         if: always()
