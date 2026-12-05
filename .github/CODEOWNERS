@@ -1,0 +1,21 @@
+# CI/CD workflows
+/.github/workflows/ @Mironix-Boss
+
+# Code ownership configuration
+/.github/CODEOWNERS @Mironix-Boss
+
+# Dependency security configuration
+/.github/dependabot.yml @Mironix-Boss
+/package.json @Mironix-Boss
+/frontend/package.json @Mironix-Boss
+/Dockerfile @Mironix-Boss
+
+# Local security hooks
+/.githooks/ @Mironix-Boss
+
+# Security Gateway
+/scripts/security_gateway.py @Mironix-Boss
+/scripts/check_semgrep_diagnostics.py @Mironix-Boss
+
+# Security policy, baseline, tests and documentation
+/security/ @Mironix-Boss

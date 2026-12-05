@@ -1,0 +1,6269 @@
+{
+  "findings": [
+    {
+      "count": 1,
+      "id": "001008761bd30eceed7ae9945cbe152b5219ee76922d248fa4d4e8a85d6fecc5",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "00302a8694c724d1977a64be6b8180b2f15bdc193d000578d113a79e235c1a33",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.database.nosql_find_injection.node_nosqli_injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "007c92e14b7e02a35c9668b40ecc40ee6727dc60f7caaa8fdf523fb5d5b34494",
+      "is_security": true,
+      "rule_id": "CVE-2021-23771",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "0086d967e6a10d470c2b22137a300b33762aad2d622ed582aca0dbeeb8320db6",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "009275a2b31803c4f26e33bab119c11c84105d3ca1610f0c177102afab8b69ec",
+      "is_security": true,
+      "rule_id": "CKV_AWS_184",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "0155acacb48854b20d756806232151f4564cfa2f04ae85509693f2316c50c304",
+      "is_security": true,
+      "rule_id": "CKV_AWS_23",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "015c532e229cd0aa564ccd63bcaa366f3a99dbd3ab5fd28a1b9050d7ceff914d",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.database.nosql_find_injection.node_nosqli_injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "016d81bffe1a5f42ac41b1113c7a5f16056ed504df2b0eec2d6aa228f5907723",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "01f6a059e74084a1e6b3378ddb5ea397d43e6a1e82aedaa41053f70b351cf5bd",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.crypto.crypto_node.node_insecure_random_generator",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "02a2e996d512c6a50708641da4b1f4ec915d6c9f795e40e47e1b9c2c2659e24e",
+      "is_security": true,
+      "rule_id": "CKV_AWS_131",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "02f3173ab4ca4a078daa88986eca2e02a54fb679e727dbda9da0cb6aae717327",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "03414b4d83fa920d22853f3a146058603e13dd6826e2d1dd113409625ace04b7",
+      "is_security": true,
+      "rule_id": "package_managers.npm.npm-missing-minimum-release-age.npm-missing-minimum-release-age",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "0358a0e88611ac8f2a8ca393d1b4c633c2f8da554c594a2a4b7ecaba9eae754d",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "037937de2af24732feafb95670e6ccec4287542840a858f51041ca3f5041dc27",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "0390455d38dabcd44508164adba72529a97b39f7b39daac58d852d2aebcc8080",
+      "is_security": true,
+      "rule_id": "terraform.aws.security.insecure-load-balancer-tls-version.insecure-load-balancer-tls-version",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "03fd41c1b06281a25d84e93e9488c5050429e12008ccf5f94219253d3885de8f",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "0508ea59032666a8847741f8571c1f2169ef28043cadbc15033cc8519f70257e",
+      "is_security": true,
+      "rule_id": "CVE-2026-124024",
+      "scanner": "trivy-image",
+      "severity": "UNKNOWN"
+    },
+    {
+      "count": 1,
+      "id": "0550f305071a5a2304ea7dda94a09355da2c3bc70f70148a21256bb8f2227569",
+      "is_security": true,
+      "rule_id": "CKV_AWS_336",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "0594fd8b912044f7292cb868ad81942f7cc37ec0bbf10dd57fa9fd7d60c2f905",
+      "is_security": true,
+      "rule_id": "CKV_AWS_150",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "05a92727ecd2e545cb5eb9db61d5b94a3907ad2c33ad0821136e0356f6f73ad8",
+      "is_security": true,
+      "rule_id": "CKV_AWS_2",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "05baabca24da49bb0f6bf36a1cd16f857311ea2be80beb80f870da7693b63f5e",
+      "is_security": true,
+      "rule_id": "DL3059",
+      "scanner": "hadolint",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "05be8c16f0d8ad0a6a10836f7324e8b0f9c8062f8087273cf305501844666ae7",
+      "is_security": true,
+      "rule_id": "CVE-2020-15084",
+      "scanner": "trivy-fs",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "06795dc082ab5a9aae1ad2869bb8ce6a58a2bf3b2fff65b4bd611895f9d66c9b",
+      "is_security": true,
+      "rule_id": "CKV_AWS_382",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "06904bbadac46f4cfe884cd6e4a675062b9486051f374d487c8fa5bcd4be0b3e",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "06940bd19c4d82b045aff272e6a802ab6f50e81b205f27dd099d71122a69a673",
+      "is_security": true,
+      "rule_id": "CVE-2026-24842",
+      "scanner": "trivy-fs",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "06974c74dac7865c0f8e81a410d61bd3b834b044a6c97190cfb547b8cd7b8058",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "071f43e9433219ea22f8bc136811c11189415564b4c241e96d67878dff9c040d",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "082ef8013dae735347687b772cebbc758f293c372196a1f7b8e86c71affd4e63",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-short-revert-string.use-short-revert-string",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "0844b1a3091dd1dceb4d56d0c0f660b6c70d74e41e201a43f8730f6ba1127381",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "08fc5d7f2980d0000a9bbe5b7c0d0c7646dcc79cfe904bc355f2545cd85cafca",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "091f654fea4eb50fee8dbcc50a116c4c32d3aa31828d878990ae930b4f9c3262",
+      "is_security": true,
+      "rule_id": "CVE-2026-35190",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "09d989975651a29c3be62da72c2da6840ab2ccb86fceeb87766b691a6e4b1c85",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "0ab6f2869d9ad7407952107e51b00b267bdeafad8ed406b72c960f1a7cbb677c",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "0ae09a2f6843bda0fdef6bc1ebf9a29dedc766df7eb2b71034252a939e5db1af",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "0b7a519adab2fc71514c42d148035fff591b5bf3ded8e93990c598eb63f454ca",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "0d139297ac674659508a56181084bb92bf4d56fd77dcdf8ffdd06a44ab714708",
+      "is_security": true,
+      "rule_id": "CVE-2022-23541",
+      "scanner": "trivy-fs",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "0d71fbdd67cb98e00de963a306f7943396a40d9db7a14262ed13833cf56c3bac",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "0da3c694c4fd0a2eb84f5c9c29f604d5a0354574b46c8b7433bcda1db6a09431",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "0dbc039ad953142fa144c840779c323689ca55c92fd6c98e449a76ed43dfa86a",
+      "is_security": true,
+      "rule_id": "CKV_AWS_150",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "0dca5b430a8394c78416476a36913d468054cd0c0bad09fb4bff97bbade9e2ae",
+      "is_security": true,
+      "rule_id": "CVE-2026-107494",
+      "scanner": "trivy-image",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "0ec963ca7644c191b74aab60c77cf431243504d348c5eccd06ae358efd7bdea8",
+      "is_security": false,
+      "rule_id": "solidity.best-practice.use-ownable2step.use-ownable2step",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "0f346e7db8e2a3feb8b145dae5c3b4f1d6b21677471ca42bc12ffafab1e0af28",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "0fc2445e4452c0d575daa2d7e3a478870a1845c44feda7e8a7d254a94c973df1",
+      "is_security": true,
+      "rule_id": "CVE-2016-1000223",
+      "scanner": "trivy-fs",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "101c304bc830bd63e42743f5bd306f1b430437232b8b83ab0d228dcf35acf434",
+      "is_security": true,
+      "rule_id": "10110",
+      "scanner": "zap",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "1049f2984b537037158911a6f313cafc822d61118a62b82700fab3511633a0e2",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "1072a88afae66e22d4241939f440f3fa9f0963d96f136879e66addb779df95e0",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "11afabd5297c309c517419eca9c5e678880e722e8a6ad622fe42f8c38192f2ca",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "11dcae0d73941932cf3d73923213617963c798a51a0cad142c07928610d90b03",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "1201eb0fa7a245898dfd10c336660df71858ba5f3f1b805765eef80cbbe4b8bf",
+      "is_security": true,
+      "rule_id": "CKV_AWS_150",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "1228c8f2104e31b8c24e2cef93f979ce1cddab691b661c70e084c920d9ec1ef4",
+      "is_security": true,
+      "rule_id": "DL3059",
+      "scanner": "hadolint",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "122e6406d9ae6dc6015e125f656b7369aecf9bf6c26525417965530b62795ef5",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "123d99cae1e59cd888609429ae1730bdec8604b06f95d5c65f3c0b6e3e8ebc68",
+      "is_security": true,
+      "rule_id": "CVE-2026-59875",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "12f43aa264411be03f04ed33a703276656c623f60b9511e340d643cb569305e5",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "12fcd30d06ee8e4a6e9ae94c170156cf7246d37263874b8a55301f9c750ed73b",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "1375bb7ae0425ffffea829e0a57d7718768f58653815a62ef6ac712fd0472732",
+      "is_security": true,
+      "rule_id": "CVE-2016-1000237",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 2,
+      "id": "13869b71cd91f97d5ff049b194a6413a1e62cc6245f7097b3ba2fdaa851d1a81",
+      "is_security": true,
+      "rule_id": "10096",
+      "scanner": "zap",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "139af9bf96baa6807300305f42196bbee8dd56c4e4b3b2a30d65eed8b68c37d0",
+      "is_security": true,
+      "rule_id": "CVE-2026-125709",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 3,
+      "id": "13eb78f3459f5448e16b1de62ab56bfaf2a0a6c7b30fa168ebe198b0437b620f",
+      "is_security": true,
+      "rule_id": "3-1",
+      "scanner": "zap",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "140362717db748fdd717c4ac4f2aa11ac4833a5e63e076f885ad890a21954d58",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "14374d008177bb2be813df5463fd817b795a9ff625e14dea1766c8de47cfdaf5",
+      "is_security": true,
+      "rule_id": "javascript.express.security.audit.express-res-sendfile.express-res-sendfile",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "1447f069faf5293fc9bfa8e0ff3284332579a1fe8449f0b2066985ccbbec2a68",
+      "is_security": true,
+      "rule_id": "CVE-2026-95619",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "14721371ade9c3066206e7b820616031bac11e2984a342765ccbf52e81be9aaf",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "14c327c8edec62682a0c17e17259319bc67ac243033a379e2462ca8ed3eea0cd",
+      "is_security": true,
+      "rule_id": "CKV_AWS_131",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "158121cf376bc70c81357e13d476901fb760b85ce4726756646289b9bafdb72a",
+      "is_security": false,
+      "rule_id": "ajinabraham.njsscan.good.good_helmet_checks.helmet_header_frame_guard",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "15cc95f495b728d9d3f7835c322366b1f45f26e97f4e76c6e751457c91353eef",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "15da5d479dcc41b1e51f60cb4f8887b381982d7c677020cc8bf2a784d4c1273e",
+      "is_security": true,
+      "rule_id": "CVE-2022-24785",
+      "scanner": "trivy-fs",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "166bcd47cd0744e805d8c02356e0996d64bbe8a375def9a662682392a9659b43",
+      "is_security": true,
+      "rule_id": "CVE-2026-115456",
+      "scanner": "trivy-image",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "16bf5ec4b606c238a263f2fb9ec0856b087a2535a5d25a7bbb2f10f399a8fa63",
+      "is_security": true,
+      "rule_id": "CKV_AWS_23",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "175b715ebcaab94c8b7b53cff5045cfe24883ef4f976e410ac7a2c554ba0635e",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 2,
+      "id": "1798c2d0cd5cea284048a0576091664398195f5739964c0a8b7d5d96e4d367b7",
+      "is_security": true,
+      "rule_id": "CKV_AWS_130",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "179a7a4d70f5f1ae45e7d8452a4ef12493407778be12e94f6e5c45c6305aabf7",
+      "is_security": true,
+      "rule_id": "CVE-2026-102010",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "17a36f2b0bd8a0f5e44156548cf1098023484538e2aaa6853996bccf4d699c72",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "18054468a181ff5462bb7f8c89be2023c86f01ba45cfdbac9903f2435b68814c",
+      "is_security": false,
+      "rule_id": "solidity.best-practice.use-ownable2step.use-ownable2step",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "18881213556d6803de53f10a99f328abcd768e9fa55592248c724416005f1ffb",
+      "is_security": false,
+      "rule_id": "solidity.performance.init-variables-with-default-value.init-variables-with-default-value",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "196c607f7b5a409e6211b183d6dd2db4b1003538c13e2d4a4e0117dcb903194d",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "1a1ead09955caea4a508c595f3788877b2f73bae9f243a7f023b8c36c0d68a0b",
+      "is_security": true,
+      "rule_id": "CVE-2026-95619",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "1a693b6df7fd6ad9fb706b7cb64f92dc9f716bc643c5ce557b79c481ac6c4d3e",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "1ab2283a67f119ce287672676ca39108405d5e06720c0b3fdaec1879a0b70e07",
+      "is_security": true,
+      "rule_id": "CVE-2023-46233",
+      "scanner": "trivy-fs",
+      "severity": "CRITICAL"
+    },
+    {
+      "count": 1,
+      "id": "1c3b7f2dee8c1335407a7c1a5f684fe549ff84151afcbcaf3c03752733f1e27c",
+      "is_security": true,
+      "rule_id": "CKV_AWS_2",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "1cc451f03c1cc2e1c433b762896d12bd8af3b2ac73c5cf1a331289e5922ea396",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.generic.hardcoded_secrets.node_username",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "1cdd0e2fc62f25c0c7844b6e2c81bf01083c59af973c1b74efba88f8704d6583",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "1dfb361e3e75cc4f542a8e2b15f2ac920bee9d92416c61f2190e63661e0e3f6c",
+      "is_security": true,
+      "rule_id": "10049-2",
+      "scanner": "zap",
+      "severity": "INFO"
+    },
+    {
+      "count": 1,
+      "id": "1e4c559b260fb687619b7fd3de16d6012f612a7d1ca31ae81a0fd0be92ee2453",
+      "is_security": true,
+      "rule_id": "CKV_AWS_378",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "1e63cae64a2754fa38c2bbc6879c2568ae4dab4c7beefe01fdbcfeed007e0d17",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "1e8914961b38b7c4f783adc04428e2f2d54751031f36b9fcc376a1074bdf97e2",
+      "is_security": true,
+      "rule_id": "CVE-2024-21501",
+      "scanner": "trivy-fs",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "1edfbd85e8a2a34443e8cb14c0efc689fd7ddaa056fb73b6f6070dc5e11340a4",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "1f178f8d87353c1ec94e5b26979f8ddad5bca0855e7cf9b0f574a9cf2583f472",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.crypto.crypto_node.node_insecure_random_generator",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "1f853f9fe93d92cfe8b1cd11d594a384cf16e5ad1cdd36228aabab4b4f09a05d",
+      "is_security": true,
+      "rule_id": "CKV2_AWS_28",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "1f9dc4e6a37d34c6414c5ce28601a5de4678d7a7e5be3d7d3285c124a40dae4d",
+      "is_security": true,
+      "rule_id": "CVE-2016-1000237",
+      "scanner": "trivy-fs",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "1fe38e33f543b027cb9c08e5948a2146e792d9911dedd29f09db876c39373ff1",
+      "is_security": true,
+      "rule_id": "CVE-2010-4756",
+      "scanner": "trivy-image",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "20399a775631dee2f82df80bcbb863baa1e9d62df405476d1f69b58daf83a975",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "205120f15607a547f8bb6edc245259daca717fe103a64269fa0c8a40828af9e2",
+      "is_security": true,
+      "rule_id": "10098",
+      "scanner": "zap",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "209011a0b80349e4fea84084c7ca4f2deb7b6a520e43e97980ccfae852b86ad5",
+      "is_security": true,
+      "rule_id": "CKV_AWS_103",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "211682ef02e4169ddb5541c15026f90e431b9a3fb67496ccbfb8757087865720",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "21484096ade9d5f6b19c52f93aae6406db660e499f01a37b575de8b2646e5b46",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "214c2655f659fe6b7248a62f99834874f33af7697d2971b5cbee347708b6ad53",
+      "is_security": true,
+      "rule_id": "CVE-2019-10744",
+      "scanner": "trivy-image",
+      "severity": "CRITICAL"
+    },
+    {
+      "count": 1,
+      "id": "21680b93881fb182acc90522c06574f84f667572109ca96c80fef6610634093a",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "21727408fb78865adde4a8c892d395f14ca8ddfc1bbcac8c7b85d8b07626b9cc",
+      "is_security": true,
+      "rule_id": "CKV_DOCKER_3",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "22e179b53b3e279162343c0ac7fb2783b341687695e3058e66ed931f1aee7679",
+      "is_security": true,
+      "rule_id": "CKV_AWS_382",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "2316489059da94bd4a93466bf938417047c2c8391c496fb993d428377dd79be6",
+      "is_security": true,
+      "rule_id": "CVE-2021-26540",
+      "scanner": "trivy-fs",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "234277be1d9a439d0311db970e172be4bc19868362472914dd584701f42d2923",
+      "is_security": true,
+      "rule_id": "CKV_AWS_130",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "235c9ec98a350902b0eb86e3f2e143b107654325417baf79c07d28e00aeaa686",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "238433fa18c606962458e8780545b0b373c7c1fe537fdf0bdea5dda9ab08f033",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "23b2ed40d287ee20ad4111a40dfb79d92c6515926336c02e6f772ce85f2ffe4f",
+      "is_security": true,
+      "rule_id": "CVE-2026-100290",
+      "scanner": "trivy-image",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "2429fa6edfeda2bf2441e7e2d219c76cdf49ed6c38b15558620e2bd6ac7c0394",
+      "is_security": true,
+      "rule_id": "10098",
+      "scanner": "zap",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "2439219a17ea06668bfa4bd2cad2713a36a08e34d7aec8828aae90571ed1053d",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "249ed86a60c094443804a2d0aebab0a07711f65955dfdb9e93b11962cc8d477c",
+      "is_security": true,
+      "rule_id": "CKV_AWS_184",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "25d278b5d6bf9c960f777e9e875d7eea49d035342a0b58de5d0c4a8a22fa6590",
+      "is_security": true,
+      "rule_id": "DL3059",
+      "scanner": "hadolint",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "25f57fe29221b7f7e9c741af7de36e85bf32b65a87daaeb16e23e7a0e3fa4101",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "2677993855cde9accb9ed1c1c2c3277676682b0082581337d5c262aef68521d7",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "27334b4d4351ebca629b5313261899e4313fddbc2db91b9c24995d6803760376",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.database.nosql_injection.node_nosqli_js_injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "273dae48fb5c0b5030227245f80526e8432ba9850c9debd9e0dbcb01b16bb430",
+      "is_security": true,
+      "rule_id": "CKV_AWS_23",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "2744b0749ad00dd898b99f19c5aa72a92b424c3fc01e3a542dc3de7406a240e3",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.database.nosql_find_injection.node_nosqli_injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "275b5c52f6b81888d2b996d88129e974c8dc6cad7f7f58fd4454bdeeb97f4d6b",
+      "is_security": true,
+      "rule_id": "CKV_AWS_158",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "277b02b813331b82ec88358296e2dfaed078573599f4f8f39764a76ddce62478",
+      "is_security": true,
+      "rule_id": "CVE-2022-24785",
+      "scanner": "trivy-image",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "27962c56b5724cbc5c351191179d26d01ccb0f1f5adc7c8c6d5a95da587082ce",
+      "is_security": true,
+      "rule_id": "CVE-2019-10744",
+      "scanner": "trivy-fs",
+      "severity": "CRITICAL"
+    },
+    {
+      "count": 1,
+      "id": "27f7d99c8a16e866c8fcd795b75e1fef4e043ccc8b545147985ba5e7803ce9ad",
+      "is_security": true,
+      "rule_id": "CKV_AWS_131",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "2820dd5d882885dc12ff218ec74e3a831facd05b9adfc346b3c3c3a91861000d",
+      "is_security": true,
+      "rule_id": "CKV_AWS_23",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "2837abeea33ec8ec754236ba8de6efacc3e08d8c30342d1f2b5259a1c2773e17",
+      "is_security": false,
+      "rule_id": "solidity.performance.non-payable-constructor.non-payable-constructor",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "28a062fcbb96e931a65c5a8897a798424513667703fa6ecd31c1b71eb7d52058",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "28fcf7d13d0d03805e9a8848f84933eab8506f4d4b752bb7e85711d9b23ae262",
+      "is_security": true,
+      "rule_id": "CKV_AWS_150",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "29a1924ddf8a84ef51d1950a7bf221d4197b427c79581e6aed32c8ec4d493d82",
+      "is_security": true,
+      "rule_id": "javascript.lang.security.audit.code-string-concat.code-string-concat",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "29d6b425e4865fad1d2cd0c3b862e29f13e0ac102157dfd9af4e73c69bed7e7d",
+      "is_security": true,
+      "rule_id": "CKV_AWS_184",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "29db8f38f2040bdceeec2705af3d8641b75e444fb937aeb75edcbbd7cf1011ca",
+      "is_security": true,
+      "rule_id": "CKV2_AWS_20",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "2a02bedfb5afa6a92b6a87e94c31e631c70e227a46c1c0afda8cb3921874aae8",
+      "is_security": true,
+      "rule_id": "3-1",
+      "scanner": "zap",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "2a338d9a8253ecd229baffbc937b7f134fba3f70bd292a9f060e25795e62b9cb",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "2a86eefae7f4ab8c7474bce13828088e584f491b57ed9fc953957a92a7bcba54",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "2ae2fbc204621e4ef8822491ceee9b4ff32045b8196fefee5b0508243ea2aaff",
+      "is_security": true,
+      "rule_id": "CVE-2026-88823",
+      "scanner": "trivy-image",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "2b2bb0ce858b6a5910255362a0850f97faac9e32bb8c95d501f7f405cc7ecd27",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "2b8b79b867edd1512a14ac389c872d07061eb940b9afc31b84d9c35b71a313fa",
+      "is_security": true,
+      "rule_id": "CKV_AWS_382",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "2be933320a02df4a7efc1d9fbaeb5b0178d46f0125847f7281cf573dd61acc05",
+      "is_security": true,
+      "rule_id": "CKV_AWS_23",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "2bf809f9fd9f12dd83c13b5bac673f34398aa1eabaa317a7253997bc81411337",
+      "is_security": true,
+      "rule_id": "CKV2_AWS_11",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "2bffb2336d2c285f75859adb431d164f4f6b753b0e9456ddcef09f1cbc81ba05",
+      "is_security": true,
+      "rule_id": "js/file-system-race",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "2c110358daf8e9eeaf68f36d91ebadf6899c2fa6f659760965ed298fd9d39dab",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "2c594038ac82113d5f0393b8a58885b793616c33c5a1ea002556ad0cb9a12ff1",
+      "is_security": true,
+      "rule_id": "CVE-2026-95692",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "2c7016c17d3f1c9b82d4386bbca85e1fa368534050ad031872790e942cc0a8c3",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "2ca0a38988614114f0e93b3f13ee8a8efdbedc2cbcf66347139dc6ec2fb88b4f",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "2cf650f2068d6f57d214382fb75a6f63cb21761f05665c0bd1f8f6851c129d94",
+      "is_security": true,
+      "rule_id": "10063-2",
+      "scanner": "zap",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "2d66a3cdd081351452aff633481929282fe2701490486f2c3b2f393bd5cedb20",
+      "is_security": true,
+      "rule_id": "CVE-2022-23541",
+      "scanner": "trivy-fs",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "2d9472ee6d9464df27502c63a178dc9895caf137a3b4d9c11a79762ff4d7b233",
+      "is_security": true,
+      "rule_id": "private-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "2ed6fefb6c98808188cfb52ae630d05722d4d5fe003154e2a985a63be5fb9f96",
+      "is_security": true,
+      "rule_id": "CVE-2026-23950",
+      "scanner": "trivy-image",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "2f146fe9d55a94d7187e61d6a8fd580d38650f99ce72d52515dcaa763cd89b56",
+      "is_security": true,
+      "rule_id": "CKV_AWS_23",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "3030a7388716297dc1e5334f8ea0d83dc86be131409a8b068d80319cf9b2f0da",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "308797446eea05db5254eedba5a433d15a53455638a43d7354719cb07df299bc",
+      "is_security": true,
+      "rule_id": "DL3059",
+      "scanner": "hadolint",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "313ae713010082a72bfd86ccb1f8a69b57ff6da3dbdbb3bd40645a98e3a805bb",
+      "is_security": false,
+      "rule_id": "solidity.performance.non-payable-constructor.non-payable-constructor",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "31672c862e820416ed251b67ce0795b71e6a10f8afef080422a76ed4a79aedcb",
+      "is_security": true,
+      "rule_id": "javascript.express.security.audit.express-res-sendfile.express-res-sendfile",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "316f14b12e43e28e22bc72e881a4c070fbf7db55a839be9866d0deca18752672",
+      "is_security": true,
+      "rule_id": "CKV2_AWS_20",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "3199cb92f2c8b024502fdc0c9161eccfa897fcdcd990f1876b32f1a961d5d345",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "31bb9c1e66d825166024b8a0cc32df19773097041175404b8d83abbcf61bc531",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "31d4fee2c361c111fb5b71a8dcc53decfabce85644e3fcb59b60419d24c9789f",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "31e8e2aec7aa091fcfed112f1c304ca8696cb921a523807bcb34b8708ed35b0c",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "31f5dcff585c0a621b6c0e13703e6a47c9901bb3d406abb3e8c5d5464774d769",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "32d50c357d7681d84aa8decce42aff31a98d8c9d7d52bab44cba03697a3ae40b",
+      "is_security": true,
+      "rule_id": "CKV2_AWS_12",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "3365feddc7b5a9263a9c41616579f428b3c14f0b5aef01833d94a2a3e73fe666",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "34bcc92160f35ad60155d1760fdfe4a7050305c109642282046b16f39696097a",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "35149dd4df55c01a75c3b5b98c0a41d67ada5a4a9eee34798f02b5a36ce5ba0e",
+      "is_security": true,
+      "rule_id": "CVE-2026-23745",
+      "scanner": "trivy-fs",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "353be9b3415ffb1b336473fe01be6a47b919d6d6dc659be659d120bbc2ed9f3a",
+      "is_security": true,
+      "rule_id": "private-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "359f90de5603ff06cd27dc5d63852f49033671a131de9faaaa8c44b2e81ed8e6",
+      "is_security": true,
+      "rule_id": "CKV_AWS_378",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "35d27ddce893c47788670d92beee471a9f30547ef64ec2a0a7c7fefc96e4741f",
+      "is_security": false,
+      "rule_id": "solidity.performance.non-payable-constructor.non-payable-constructor",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "35e58b73905724819b5a969eebf3cb07095b5dc6b46a09f752392bd2c5f2e6b6",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "361148262b933c14035c90dc0fd8743be30e3327b3c44d75e0d79cbbf82fd09c",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "362123fe645c06f70d7e273c637f3da861cea6028745087f86f6a79d92f99f47",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "366e4d21fa6cc7d8fc2df789f2643f41ae4b703ae0a13e356c3e5e98b4d30aa2",
+      "is_security": true,
+      "rule_id": "CVE-2026-59871",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "368c021494e52ff5cdbcb5d8e5e0a8d7118a1a151ca869a4c0ceff490ea40382",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "36a6de97ee4d78ce1907a0b1bb43b897f5ad4eb267e406817260f06ad8c45bcc",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.database.nosql_find_injection.node_nosqli_injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "3751e4ef82e3dcdacf26de3231aa39ce2d6820c0219148c896da8d96044ef688",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "377ebae145c2a1138c59240b480789be0734a1a92cc2a5bcc7f96997aa6c65b3",
+      "is_security": true,
+      "rule_id": "CKV_AWS_91",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "37ac5faca27267ffd557d08268ae2bd564b36e43e6c6085e98dcc551e0fd5fb2",
+      "is_security": true,
+      "rule_id": "10049-3",
+      "scanner": "zap",
+      "severity": "INFO"
+    },
+    {
+      "count": 1,
+      "id": "37ecbacd9b86b13db22f10e21666bbd5fe8b81b46ffe82ab1712502c0b9b502d",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "380c3d36c36b7eb064ae2122425abcbd89ec66c02c7f757a9a9a522d556ee1a2",
+      "is_security": true,
+      "rule_id": "CVE-2026-59873",
+      "scanner": "trivy-image",
+      "severity": "CRITICAL"
+    },
+    {
+      "count": 1,
+      "id": "38252322334a41fc4a7fb33a1e372391c4497605c31204b41ff0e238e55dd587",
+      "is_security": true,
+      "rule_id": "NSWG-ECO-17",
+      "scanner": "trivy-image",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "399f81a661d4a85cf27f83f9848cb45a3ea32298492579d51ad8439a92ceba7e",
+      "is_security": true,
+      "rule_id": "js/incomplete-url-substring-sanitization",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "39a1fd895d6b2cd7fa5d7a22eddaeff9a455d0ffda834573f5ff8c6aac7f1da8",
+      "is_security": true,
+      "rule_id": "CVE-2015-9235",
+      "scanner": "trivy-fs",
+      "severity": "CRITICAL"
+    },
+    {
+      "count": 1,
+      "id": "39ac55c1b962ab7cbba455fcb609842d55d8f63e028f0dd3f48f7b62822233e5",
+      "is_security": true,
+      "rule_id": "CKV2_AWS_28",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "39f282d69cf693542c6eafccdd870a832c7f148749dd851be648894628c9953c",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.database.nosql_find_injection.node_nosqli_injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "3a14111a2647da02f7a3645369b681832108c3001efda28530ff073ad80cfa19",
+      "is_security": true,
+      "rule_id": "NSWG-ECO-154",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "3aedf19f29e3083fbbe7faae6d8077a54a24b0b3a32f0f032b8e911f2600b2b0",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "3b357022245f641d900b5ec56956bdb72ca3d676028b3663949547c4923239d1",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "3b4f0470004bb06e4215a076ae46805ad7af47f1a6bbd368366a9f9b160556ef",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "3bd58efa29f2680b9d1560f13ea5c34b0129aed8c67b211c8a547f9a26c0a6e9",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "3bda1f81e756eae4a3532ea9ceb18eba5214df2cfd81e42f51e1c5e616d16c21",
+      "is_security": true,
+      "rule_id": "CVE-2025-57349",
+      "scanner": "trivy-image",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "3c63bc5c15a4f98da5425a92de667572f3671da06c599a28a696e6e3d30713f5",
+      "is_security": true,
+      "rule_id": "CVE-2026-115819",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "3ccd0c5dbfb3eeb574ff1090bd842b5648939d37bd45e229480bb9de0c561cd5",
+      "is_security": true,
+      "rule_id": "90004-2",
+      "scanner": "zap",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "3ceb763ff4ae55cdb78e31be00bfe3d5bef55d78760ba82342debfdf197e3b0b",
+      "is_security": true,
+      "rule_id": "CVE-2015-9235",
+      "scanner": "trivy-image",
+      "severity": "CRITICAL"
+    },
+    {
+      "count": 1,
+      "id": "3cfc25ea41e3e14a2e2282e8afb817773f0fa0b0640792eef75d230cefa75170",
+      "is_security": true,
+      "rule_id": "CKV_AWS_382",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "3d49d736914c22645bc13f6565cf031f914188afdcf66b6dfef84574ec93b98d",
+      "is_security": true,
+      "rule_id": "CVE-2026-84785",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "3d53f171c3eb96412dd6a0c21b1ff318a23e125a470f58955a65f04ca4089c50",
+      "is_security": false,
+      "rule_id": "solidity.best-practice.use-ownable2step.use-ownable2step",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "3e4b4179480d6db3adc725596be972f009be0fa463c12191cd90c2fc408c30fc",
+      "is_security": true,
+      "rule_id": "javascript.express.security.audit.express-check-directory-listing.express-check-directory-listing",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "3ec9cd71f079d1d923b53d13f58efae692fdb0a066ee6e7baecf963cd0bf35e8",
+      "is_security": true,
+      "rule_id": "CVE-2026-115456",
+      "scanner": "trivy-image",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "3f1255e7ecbf849a7504abed9f0f9122845bf099e20a76ceaa585f50023c23f4",
+      "is_security": true,
+      "rule_id": "terraform.aws.security.aws-subnet-has-public-ip-address.aws-subnet-has-public-ip-address",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "3f36329f21a3ba9b1cad2d8400d877e033ec0619ae121a322870320ad50eb2e3",
+      "is_security": true,
+      "rule_id": "90004-3",
+      "scanner": "zap",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "3fe2290fac08c0817990a30aeaaa3724f8551c4d0d138f1d5436283df8ee4834",
+      "is_security": true,
+      "rule_id": "js/user-controlled-bypass",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "401f05550ee245879ba6122a230b83eb7b99c561371e14f4b02376cfe77e2b6f",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "403d93391916af506985e4b0c3e883255ae7ba1063c217a81e4e6ffcdc8f8c3a",
+      "is_security": true,
+      "rule_id": "CVE-2026-45736",
+      "scanner": "trivy-fs",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "40e6085dad47b32b3e2916792dfe1ab8329f47b3605a5c5730d22a003349a2db",
+      "is_security": true,
+      "rule_id": "CKV_AWS_260",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "413373e64e291e5b0141c9ea52155fb521f2711100e33f6f876d319e7face12a",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "41950071553a0f4bd27c94e26c5356da6f3d4e85e6b839e3ad0a409fb619525d",
+      "is_security": true,
+      "rule_id": "CVE-2024-21501",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "41b8ebee6d1152871b10c267ba36d40e4cda6971ba3cc81f6ce3fe90b133263d",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.generic.hardcoded_secrets.node_username",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "4221ffd697d82cddaa76f3d56fb5b6b49ce84d3230b1ba78c1eebb1d46820853",
+      "is_security": true,
+      "rule_id": "CVE-2026-121757",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "425de08e7c86e99a00efc9e96ce6fb64bc6c9c6fdb0965f976920c6b59c4514e",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "42cd6d8ecd8059373d88bfdb16e68b17ebc03138d525823b8743faaf09c25038",
+      "is_security": true,
+      "rule_id": "DL3059",
+      "scanner": "hadolint",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "4302f269b713c182ae5dc67dba1c4bcf73e9ee016529253e1af12fcaac062927",
+      "is_security": true,
+      "rule_id": "CVE-2026-113654",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "434f402394ac1e42175ae003ff870bd73981d98eb17aaf984f1a877be5450463",
+      "is_security": true,
+      "rule_id": "CVE-2025-57349",
+      "scanner": "trivy-fs",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "4356345820e582f8715908bce5d63c413424ca796ff679a2b0affc412a73290f",
+      "is_security": true,
+      "rule_id": "CVE-2021-26539",
+      "scanner": "trivy-fs",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "43bdd45f4975b903c3a1840b5f9874d2c35da1205b74b6925b3d629af651baf8",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "43c7845f768be9e25961ae915a6cde75913f838a6f94fc35c45e2b8837e28bea",
+      "is_security": true,
+      "rule_id": "CKV_AWS_394",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "44319f85c28479d19c05e975239e4fd98864af710baeb11a3a29f01dba54f475",
+      "is_security": true,
+      "rule_id": "CKV_AWS_333",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "44cde1f0c17b4a822622b4621fca29d4cf1ddfe26e61feb85014eceed8191066",
+      "is_security": true,
+      "rule_id": "CVE-2026-31802",
+      "scanner": "trivy-fs",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "451dfac5644db883250962b006307bdff59bf97972c4c874bec2f96b1adcb910",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "45243583104be0f947d6cffefd85f5d6beed6a89fe933111d6cb99f2d9fa7b4f",
+      "is_security": true,
+      "rule_id": "CVE-2021-23337",
+      "scanner": "trivy-image",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "458f812793bb9a207b852f9b84da35d07801b0e0a374201b1cd99c80dbea320a",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "45c7d41cba471f966780eceab300ee7d581a1eb2afb891f9113c9dbee2177d3b",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.generic.hardcoded_secrets.node_username",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "4663d3822d34b0f968a8a27499abe2f4ed4454b2ae306db84411fae1fea1badb",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "471124d011ef3ed8789ac9294e577c7b006e279386392358e8fc3bfe95fa7d22",
+      "is_security": true,
+      "rule_id": "CVE-2018-16487",
+      "scanner": "trivy-image",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "47714c6bc1f6157293e895b79f64ae635abfd0a4cef22a18f4e1d7690cf27714",
+      "is_security": true,
+      "rule_id": "terraform.aws.security.aws-subnet-has-public-ip-address.aws-subnet-has-public-ip-address",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "47725743e28b832e5dfba48274034dd1e48339fb649e91c80665259703ad51e4",
+      "is_security": true,
+      "rule_id": "js/incomplete-url-substring-sanitization",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "4777c2cd3993ac03f1ba6966da7fc5da041d7dff237ba5b0bce91f80af9bcc26",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "478f689c6c72baf0c7fdeb4f311c114f9d520ad28f8b399a911d62e7d8b9e78c",
+      "is_security": true,
+      "rule_id": "CKV_AWS_23",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "47bb9e250f72f09da8dbddc6e2d66ad730b859e95471a149630be83c7e5b7f95",
+      "is_security": true,
+      "rule_id": "CKV_DOCKER_2",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "47c6828841fe68035766741666bcf6fcbf67cfa315ab592c5840bf9ea6e9b76f",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.generic.hardcoded_secrets.node_password",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "47deab95f171f321c458e3998c4ab62095027897b20e5d92a474275950e7e36c",
+      "is_security": true,
+      "rule_id": "CKV_DOCKER_2",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "482a951ec9abd89ca0a783c140f2669e4eeb7e80d8d18a49f4cddb4d4833f422",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "48644d39879996004117e030e68f58bf45f2cd689f3efd5d2f9b14a79b85a09a",
+      "is_security": true,
+      "rule_id": "CVE-2026-95619",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "486f953c6b2c8a0f771cd37bec5835e0fa0e78423701f0b84df9817253aa27fc",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "4895723762b3459768f5473bb7ca995af2cfb2a0181bf82ef7c416ef2a19cfcc",
+      "is_security": true,
+      "rule_id": "CKV_AWS_23",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "48e1caceb64b8c1d37ed7c9f406dca7b7ab402c6d7504c25cfc17e23fbfb7091",
+      "is_security": true,
+      "rule_id": "CVE-2026-114690",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "48e7ad754f615599b2b98779dec2fdc2b444cc9e9faa79c3bacabcd95436ed0d",
+      "is_security": true,
+      "rule_id": "CVE-2022-25887",
+      "scanner": "trivy-fs",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "4930f9b2548da85cc73deae542e989e461d27c32b57db339c610abdfed71c31f",
+      "is_security": true,
+      "rule_id": "js/incomplete-sanitization",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "494f537a37fb472cee66aaf213f30e4edf5101082235608b5f37a82bde556a05",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "49b58d914fd5610dd94dbc08b9eb8debbba5b15924302f175b935d0fee9171af",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.database.nosql_find_injection.node_nosqli_injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "49c9314546465317084185dbe62f548125bac66254bbbb32838df914c7b62182",
+      "is_security": true,
+      "rule_id": "CKV_AWS_394",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "49deda758a003fb02f4e6ba75d096183c69e865bbb012e156c12f7c50aca866e",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "4a6fa6b41f8f9d9d512e1c3aa9ee144fc1ef850dd562f3f85df89e0d1e141827",
+      "is_security": true,
+      "rule_id": "CVE-2016-4055",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "4a8fd6d45b502031b8219fea364c8738bb8ea34fe3dab4409d83edb2a50a2ecb",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "4ac36a803b81e0ae8d7fedfb72ace4c2c919485e04b7fec7622a655af1df7957",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-short-revert-string.use-short-revert-string",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "4ad610d4eef5774a0570a2d90b8660ae45eb9ed29f6b6cbc05d672a3b19d8f44",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-short-revert-string.use-short-revert-string",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "4b1a0413f6b76c03db2d29a110b2021027f2a255a334b87bbcb4d6e48584b8eb",
+      "is_security": true,
+      "rule_id": "CVE-2026-114690",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "4b1a1b8cc94a4e105b5401d37fe8e7fdc7c04a924fcde2ec59438580ef915552",
+      "is_security": true,
+      "rule_id": "terraform.aws.security.insecure-load-balancer-tls-version.insecure-load-balancer-tls-version",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "4bb7281ce9499a9a77fdd4eb3c2ad4b08e29e8abe3a53fa302216a4ba2506ed9",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "4bc90df85d9daa4dbb3a96e17f0a795820c0715882233d7cf5ad87e4b098b2c4",
+      "is_security": true,
+      "rule_id": "CVE-2026-113654",
+      "scanner": "trivy-fs",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "4c3074acc3e130267182d7f34b61585e84722046a936af347aae99af9e204a20",
+      "is_security": true,
+      "rule_id": "CKV2_AWS_20",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "4c7168683ee74cfaaae55c3ea74c6d67549e6c27fe8a2f357aac1fbf169c9a4a",
+      "is_security": true,
+      "rule_id": "js/missing-token-validation",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "4cd4c21acd1d789eef47f1ff7bc3492f2a097f098509b19506085c8f4460bb02",
+      "is_security": true,
+      "rule_id": "CVE-2026-95619",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "4cef798e37e095ab210a6a0dfc325f64adac1511711241e68118ac5c975cac21",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 2,
+      "id": "4d4453c03a6057ae32fccea417af7926f64514802a4a49107efd88be6282816c",
+      "is_security": true,
+      "rule_id": "90004-2",
+      "scanner": "zap",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "4e3751019dd1956d695a3042a194e06140aef0397c7bbdf4d5d1626804c00c86",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.crypto.crypto_node.node_insecure_random_generator",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "4f03693a644784d0cf9e2f1d90ac9dce8d854ed3b007fec7df6341a6bc47ff0a",
+      "is_security": false,
+      "rule_id": "solidity.performance.non-payable-constructor.non-payable-constructor",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "4f5b73507bb6827d962c330d51fa7fffe2b1db4db2511a5733a951c6131f6893",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "4f733783d43713e9c11c984732a5efb901eee88e3402416319c8b9d83bf7a0e4",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "4f8ac9c9736c1c8ad95d77e014754cc7a5a627c0b87cf9c709760c30c56cab92",
+      "is_security": true,
+      "rule_id": "CKV_AWS_338",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "4f9fbe7f49b1ac12ffd2b30c00ca6f8aae94d63e99f155df631fa74cdca50bee",
+      "is_security": true,
+      "rule_id": "CKV2_AWS_12",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "503ba9db0cf415facf05c69a8f08bf69840067aadf1c443f73917145eb77984a",
+      "is_security": true,
+      "rule_id": "CVE-2026-114691",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "5048d6706dc37706ec8fc8d12f8954d3403d103b5f36c2b08f57bcc6e36a5d85",
+      "is_security": true,
+      "rule_id": "CKV_AWS_382",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "50563423cf4b1f16ab53dfa8338d7ca4d1b22ce4d431cdcae31cdb8a897a95a9",
+      "is_security": true,
+      "rule_id": "CKV2_AWS_5",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "507245ea48efefcfd23ccc435c101f93ea3d2a301c75b2e4c68a10166b5ffda5",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "509f9d3ceb4b3043efc9f22e0b2e459e8a41f738dc8ec88972b7f1a3b1b921e9",
+      "is_security": true,
+      "rule_id": "CVE-2018-3721",
+      "scanner": "trivy-fs",
+      "severity": "LOW"
+    },
+    {
+      "count": 3,
+      "id": "5162bdc2e615eb439f3a64a2c9e4ed83b2548bb1afa5809af27ddc2817463c12",
+      "is_security": true,
+      "rule_id": "10021",
+      "scanner": "zap",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "518ec1971eacecbbbddbecf8ec58efbc1eadab2b07b63286e29dc0fdf83f898b",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "52c47e8daebfb83696343289abd10b4ae6d2bf4d331c31d7d67ccb4680045cac",
+      "is_security": true,
+      "rule_id": "CVE-2015-9235",
+      "scanner": "trivy-image",
+      "severity": "CRITICAL"
+    },
+    {
+      "count": 1,
+      "id": "5396b69d2334e6abbdf3a915329d6252d30a10eee26abf897e6ebaaccb582457",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "53bbc1e45f074387c13b804ef5e990687674d169801c08d82c85aad4f8b52ebd",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.database.nosql_find_injection.node_nosqli_injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "53f83ba57b4db9f4e610786a129ec713b3b4bf9d6990d8ac035af1d4783e5592",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.database.nosql_find_injection.node_nosqli_injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "54e8b3fd120fdb153a4fb66e8cc6bd4a830bfdc86939a3d4a4353035fd34d667",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "5518f4c504595529c32b738deef2ea8934a2b4d94f8f1bd180906d34ec8e8f73",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.crypto.crypto_node.node_insecure_random_generator",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "55431a8e1cd21b4207af83c247653d64e7bdac6b4700142088a4628179899509",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "55650486c68923a1a809c2c8260bb7647a6d19f8653cd5a0576b8511a9235ec9",
+      "is_security": true,
+      "rule_id": "CVE-2026-121482",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "55b559130b5fc06b5d23ebfd780d59602ea33a92f289c5e135594121ae5187c1",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.crypto.timing_attack_node.node_timing_attack",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "5604fc3fd55e9679f5662775995b6327e482de3f3df0ded8b5bcf85b1ee513b0",
+      "is_security": false,
+      "rule_id": "solidity.performance.non-payable-constructor.non-payable-constructor",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "561f1a907fecfd7bc75f8c7b56ffb5acedc623f52a8ae1108214524e276deb06",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "56cb606598be05f478b2f49235bfe924b3da9730bf75ab41854a245c7ac86b67",
+      "is_security": true,
+      "rule_id": "CVE-2016-1000223",
+      "scanner": "trivy-image",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "56cf9ec91f0ce2c0681f18ca457e149a2321aaf2fd7f4b96ed94147e41942ed8",
+      "is_security": true,
+      "rule_id": "CKV_AWS_382",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "56f79f595875362cf5d79164bec5c0d66fb9b137dba0041312660027f55e0783",
+      "is_security": true,
+      "rule_id": "CVE-2026-125709",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "577aebc6f4379370f9ecd141625c79087a9245a542a592b5888e808ac16f5e71",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "5782e17bbf11064fe789fea2fed9f8cab9ce40901795af311d87292269a98f89",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-short-revert-string.use-short-revert-string",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "57b35325d8c96606694f5e18e7930d1c34c7545b587768977e5d5627da200b1f",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "57fec49c2fb0c8b3286cfdb8eb09552d28c6d3851923a75949a50fa30314f017",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "580c9a5c4270efc434a3aa305b43d6e939062822aeef946c6e1591f8c70d852f",
+      "is_security": true,
+      "rule_id": "10110",
+      "scanner": "zap",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "5855e42ae59762bf4dd1d3aa59e868f56645ddd25a8eec81692493fe43f7e1e0",
+      "is_security": true,
+      "rule_id": "CKV2_AWS_12",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "586b15120c59d55adc62fdc23bfaa06941d620f1a4796c631b12b3cc8c3bd438",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.headers.header_cors_star.express_cors",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "58f175ff73b226927c9302aa497696b84e9e3546abe58579d9d0e25440b1a0f2",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "5926424e1345b6b17738d7113ddc32adbbd847be96702bf6c573eb738af31e3d",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "59369e749ff735989f10ca386b6031c49818baf17873a623fe9635ce18657fd2",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "59e4682d6a3a2d6b19071d24b1cf5ae019fdde7ee11b03d3c01bf23fa632cc37",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "59fdecaeff622b6dc01dc759cff6474ad8b9347431a4f7580aad0bf5c805176f",
+      "is_security": true,
+      "rule_id": "CVE-2019-25225",
+      "scanner": "trivy-fs",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "5aa64c623e40a61f66d68a85d1df20f71353bf7250e54bd0439ec1eeb0c904bb",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "5ab45fff7476bc328f561c25dcd370e4c42ef4964683066bf8f67dedc8225a27",
+      "is_security": true,
+      "rule_id": "DL3006",
+      "scanner": "hadolint",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "5aec6f4d86028d79b2c1b35e61f7430aab2c4379280c14f00a8c427e5a553bc1",
+      "is_security": false,
+      "rule_id": "solidity.best-practice.use-ownable2step.use-ownable2step",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "5b6ad75a92d1881042dd03bcf0e8f1ef929a149eb570e07d38463eb2b9d27e8a",
+      "is_security": true,
+      "rule_id": "CVE-2022-25887",
+      "scanner": "trivy-image",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "5b6c55933b0dc631f33de8f4f16fa4dcd4096a8b1cade0214e223b95d29c2cf6",
+      "is_security": true,
+      "rule_id": "CKV_AWS_333",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "5bbadd826d4d7733498dbb121f1cc22fbec0b531cfe9ad8c954b23ff37f9b733",
+      "is_security": true,
+      "rule_id": "CVE-2026-114690",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "5bdf587b8d3bc4bf65bcef8c547b55eaae4b3e6f835ec074100aa775c61dc98f",
+      "is_security": true,
+      "rule_id": "10098",
+      "scanner": "zap",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "5c09a01dbfc04df943d140f49428423dc6b10dea8cfbc82514f872becc8d5b5a",
+      "is_security": true,
+      "rule_id": "CVE-2026-23745",
+      "scanner": "trivy-image",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "5c11f0319834bd5c13a49623def5f9cbd9436df3992ffba0ec502e905b743e1f",
+      "is_security": true,
+      "rule_id": "NSWG-ECO-17",
+      "scanner": "trivy-fs",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "5cbcabfe661a3d91b20e846e5916cf1dcde3b03ed2fde60d9f77237b27e60d53",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 2,
+      "id": "5cbfc26c4a6fba7179356015de1da6650bf42d7e37372fb888cd5876aba504b1",
+      "is_security": true,
+      "rule_id": "10109",
+      "scanner": "zap",
+      "severity": "INFO"
+    },
+    {
+      "count": 1,
+      "id": "5cc6690590a81c382686b622b5b8e35855df432f06176e0b1066c263252900ab",
+      "is_security": true,
+      "rule_id": "CVE-2025-65945",
+      "scanner": "trivy-image",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "5d3a69711513be381efc3fa49c65819446c380d2ee92b3c9e11b7870d10ad2c2",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "5dde9de374975902a250e1606952ab348198664d9de78256e9f31649ff6708d7",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "5e86756006be8b8cec192334e55e6d9c88ce54c92557d9f0c73d07aeda3f319d",
+      "is_security": true,
+      "rule_id": "NSWG-ECO-428",
+      "scanner": "trivy-fs",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "5e98842421d221e2a6843105410f81178a2ae9b104e223f4cf72973b4d4297d7",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "5ead92a9b61f842e452f00a3ab60761ce6cd38ba256a8b3457dab46cb6489b93",
+      "is_security": true,
+      "rule_id": "DL3059",
+      "scanner": "hadolint",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "5ecbaef7cf4614987904bc6bb9e082f61f25570081bffe833e8bdf965e4ad1b9",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "5f564997f8a72f032154ff36b5eeba13fb99cf6fcf4e1fee499c2e513a4aa457",
+      "is_security": true,
+      "rule_id": "CKV_AWS_382",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "5f7c1b05eeacc96fa0067e92354d03ee4c5efe3b5f6b937b84488326885c1d02",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "606718bbcf89faeb3509afbac5aa8fefb67bb73a3866b78956446b9ecee1bcaf",
+      "is_security": false,
+      "rule_id": "solidity.best-practice.use-ownable2step.use-ownable2step",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "607e3621b0a7b775398c57f64c94ede650a7a8626a31d788524fd8d3d6843c81",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "60a7f239240eb802fff60652ebf9a278732d5f696639ab73457ac2b93628729a",
+      "is_security": true,
+      "rule_id": "10038-1",
+      "scanner": "zap",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "60ef7cabef3691f8a0122c777d9e8da710c42808a831b8f96825585fc98f42b3",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.database.nosql_find_injection.node_nosqli_injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "6122bb833f62f6503d687aa815cfc531bdf1029e3d71eac129e776cb06fcc39e",
+      "is_security": true,
+      "rule_id": "CKV_AWS_91",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "613c3abe2b98a47ead9327078f5eabd69db90b9136b927344c0d98957ca0f6f3",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "614da109a3a07efafc10f5e04d9b597b1448b3d22ed808c294f1e9fd30c74a93",
+      "is_security": true,
+      "rule_id": "CKV2_AWS_28",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "61b4fd1816b77930f85c6eccdd85820a33b9bb644d8e4b58298b6f169cd9f304",
+      "is_security": true,
+      "rule_id": "CVE-2021-32822",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "61e97147dd29dcc45be6844353dcb9f4a961847f84cdd1f5581bea1270026e13",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.crypto.crypto_node.node_md5",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "62f1ac7c9e8a66ae45ca3900ad8b0d594c8e98b6ddaba671504248a47b6303b0",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.generic.hardcoded_secrets.node_username",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "62f5ef1fec59af263b513b6135628815572237f670baa8c0964cd20c3c9550dd",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "62fc615aeab75ca3dc24c894bd2e5075f551c192de72470b689925a5694b24fa",
+      "is_security": true,
+      "rule_id": "CKV2_AWS_12",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "62fdbe87a20b1c77ef13e1872303e03085bb7f127ed927bb964a24cfcc30c1db",
+      "is_security": false,
+      "rule_id": "solidity.performance.non-payable-constructor.non-payable-constructor",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "63220acd424c5039475241cbf4afffff4fb00c3e41d55ea7a05087fb39e7c2ba",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "63b035f60f1a27d035b3faec25ac4c98cfafde8454af515e51f01e49c78ee93e",
+      "is_security": true,
+      "rule_id": "terraform.aws.security.aws-subnet-has-public-ip-address.aws-subnet-has-public-ip-address",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "6435c07fc7b2766c1c603982542c16a4cae6de7d96e3d4b42b2fc64e79667392",
+      "is_security": true,
+      "rule_id": "CKV2_AWS_28",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "645d4c148846c903ac32e3ebd0de213b6eb10e98c3524f519717a348a6bdbf0c",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-short-revert-string.use-short-revert-string",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "6473d6c22a0fea9ebbb28d47bf63bdf4036c0b27b5c2c48bbc87eb5329207ace",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-short-revert-string.use-short-revert-string",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "64a477a970d613ddc1f5a5fd7ff4eef17a1fd09dd5548c5201b5a72f0f0dcaa7",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-short-revert-string.use-short-revert-string",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "64bf21403381f6dfde24e3647a4f5d183e112874c73881621122a1ca562a1b02",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "64e49251355520db081de677fe40b419ae3dbb3b868e441437fc1a623c6127ae",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "65b522e41f5d2ddd341f76017c47beffe0e747b583cdb48eaa9e16664e67fb0e",
+      "is_security": true,
+      "rule_id": "CVE-2022-23540",
+      "scanner": "trivy-fs",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "67211b9149c7c71fe645e8d2534459d54c379af75a61c230226e3b904c5ac7c6",
+      "is_security": false,
+      "rule_id": "solidity.best-practice.use-ownable2step.use-ownable2step",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "67f9d752cf297dd9776f561fad0f4ee83dbcdaf4aeaa4e6e181f7e0b0a3d0d90",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "6856367c87dbbd3f13bb22f16aef36ecbc5b4293ae513d41d7e39e5f53f45c38",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "685e7cd15d483ee63a2a75bb87bec8732319ff0fc77c74cb5a39bdc06a910dfd",
+      "is_security": true,
+      "rule_id": "CVE-2026-114691",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "686419042e73bfdb9efe8a91f2daec6d0b69c297cd932641eaa8f660c3b2a541",
+      "is_security": true,
+      "rule_id": "CVE-2021-23771",
+      "scanner": "trivy-fs",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "68751a80739916a93b8f999a68089cb6e356984d6de96fa82e53a50d020362ae",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "690c91ecc5b439e05291f8d4b89ccfa0022700f3f37848744abe02aa23d4655d",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "694ee20fae8438c440f4fef1f8c99ca8b198d58341c439b4ff0e6bdae9ed4c3d",
+      "is_security": true,
+      "rule_id": "CKV_AWS_23",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "69b9f5cbdd74050cc230aad3ca9bcc423142ada1d9ec05f1e1127bfdf48c4f09",
+      "is_security": true,
+      "rule_id": "DL3059",
+      "scanner": "hadolint",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "69e3b22a7a8e4dd835485e219529fdaa8e423245f1bb7a59d777c887233f6e77",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.database.nosql_find_injection.node_nosqli_injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "6a6440b7e800ac1f203d65aad5f938da72987fea5eeecd434ebad3d087954483",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "6aa3be38ac10c697bfb1edf5e5e75a0bd501452121f73af7d09229a288c03805",
+      "is_security": true,
+      "rule_id": "CVE-2026-124709",
+      "scanner": "trivy-image",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "6add69018e16f29db2d3ec49dde3c721d60babd45b063b30d7da20d9589b8236",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "6b0cd0b60826f1915ec818c5144f99385b2baddc15055aea337c5561e2420625",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "6b249b6bf33584da562754111888a8c8ff539e1829b497271806a7ebb4cd33f2",
+      "is_security": true,
+      "rule_id": "CVE-2026-84786",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "6c64c8cf2d50ccdac8c7ad7dab732b9ce6c2091987fbbbe86bc2ca68efc41b1e",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "6cbdcfed15f9a6c5267f7c787b74e3561f5ea5ee8e67d7099c7840cc5a861746",
+      "is_security": true,
+      "rule_id": "CVE-2026-84243",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "6cfccede3d913e34198f1d95b29a69605d85792f7cc7d1757f1c9d6a3e49a98f",
+      "is_security": false,
+      "rule_id": "solidity.best-practice.use-ownable2step.use-ownable2step",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "6d06a6bac84df33998f8d1b4abcc08a7534d9308bcf98729882e35c8ae9bba60",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "6d195a111e392bdcbc55ca5d4a03a4220b0dd19b4010e0ebfbde73784e2cff84",
+      "is_security": true,
+      "rule_id": "CVE-2019-25225",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "6d2ab55f4877998fdb74f777fce6c516639ab2b092b6ee45e41e8a472fa1d72a",
+      "is_security": true,
+      "rule_id": "CKV_AWS_103",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 2,
+      "id": "6d618aa226f0a471d54e999081d13e4f2776941a2997f03e0e845fb04de001c0",
+      "is_security": true,
+      "rule_id": "90004-3",
+      "scanner": "zap",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "6db248f88564be9c507f41a38f99549dbe294a8f672ecc5d3013d18f0c71fc25",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "6e5d8dc2a5205a5acb34979f97447783ce03e2cda3f70204bba6be6651c18711",
+      "is_security": true,
+      "rule_id": "CKV_AWS_378",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "6eb0707929a89586f329b29b4a13bcbc3f781d56b32f9cbf4c8c380c2e954375",
+      "is_security": true,
+      "rule_id": "CKV2_AWS_11",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "6ee51002e8546e5d4cde4f1a341ccb270250199092e36d73e7bc786a0f340d15",
+      "is_security": true,
+      "rule_id": "javascript.express.security.audit.express-check-directory-listing.express-check-directory-listing",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "71183e2d0ead58c7b847e7d053baa19c5e2ee61adbf32206ec332bf8e5da8bb2",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "7121f9986548f2487f30f1ec82e7d216d1c1b658a63ea20e5f503b9aee6fe018",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "71cce46e218bfc4eff886e8d86b5022a48d6924283de27fc47ecfd60016cb40d",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "71df4dc33a38c33511d355d59a75177df45b47511e92a64f2ccafb013f94be20",
+      "is_security": true,
+      "rule_id": "CKV_AWS_131",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "72793d17d0ec14849b89bbfdfa694694f91f5f2393f5a405ff58e61329523107",
+      "is_security": true,
+      "rule_id": "CVE-2026-125709",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "72dce850d28972e8b95c5e5255da0b7e954277800ba7e8979e550856a43a39a6",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "730adb3de2a018abcf6479841cea7c6f74798140bb9c6bdd6a38828ac2bcf2b2",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.crypto.crypto_node.node_insecure_random_generator",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "732e53c2205e23fd0a8ce10dec72a157f09ad0efacc72b3650ee66d9ba1e525c",
+      "is_security": true,
+      "rule_id": "CVE-2017-16016",
+      "scanner": "trivy-fs",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "73be01d44af1a831fbd5b2204a38f5af1f428db5d23bec52f3e7722f7001cb31",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.database.nosql_find_injection.node_nosqli_injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "7449431505d6b6801308d1a1a3b4ea8d0e63e4be08ec49fa23ef2a0178e0c9cd",
+      "is_security": true,
+      "rule_id": "CKV_AWS_23",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "74ae487ceb69a0f1f930ede3e494dc26be278d8ad02ce6df43c8d866bc9e0511",
+      "is_security": true,
+      "rule_id": "CKV_AWS_260",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "74e40ab2ddba9ce238ac2ee7027ff1636d85696bea96f4e6a7e2a4e0f83cb5fc",
+      "is_security": true,
+      "rule_id": "CVE-2026-53655",
+      "scanner": "trivy-fs",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "74fed173c83e2eff8210597b326298cf182b8c23aa775cf5e1781b6ce57f911a",
+      "is_security": false,
+      "rule_id": "solidity.performance.init-variables-with-default-value.init-variables-with-default-value",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "7574474ef2b08b2153ba71f3b103ccfd728eb74549aaf34b11c52d4903a066e2",
+      "is_security": true,
+      "rule_id": "javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "75fd37d5074530f4bd976db6d937330e1837c0684f1a41c808da58b52828cb5e",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "76176571d92f47683e8dfa334aec31f9f39f0c4e5e1078bc577f1e2b621dfe14",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "761e575295adf019c5973e74411ef5d777ffaf834aff177b715d90b626c66153",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.generic.hardcoded_secrets.node_password",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "76a19242956f936b71c5950ac757fbb37835a52e1a7a95cdb3519f22ff79a6db",
+      "is_security": true,
+      "rule_id": "CVE-2026-26960",
+      "scanner": "trivy-image",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "7716c1a377f98f2830eeab0dce6be1e5e605e5b30a5777d1b669fea1d849a4b7",
+      "is_security": true,
+      "rule_id": "private-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "773dd81eb85a4520a7398673100992afe51ed1c766425930841285972fc9f299",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "77bed19ddaeec170e2dd1bc8b146eddecfc1958ea341501840ef5ac9d37e306d",
+      "is_security": true,
+      "rule_id": "CVE-2021-26539",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "77d280d5afe6d84a4f07085d865edd0d6fff26cdf91e5f4803b790b492753bfa",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "77ee8184605bd656694d23998232f5375e05d7c803f9047a30c2e11b0c195923",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.database.nosql_find_injection.node_nosqli_injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "78c386c20e9ed760ecc36eb7dc89ef78d483e0ae221367b43fd4c66beeb01fd4",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "78ecf7519b559bfb0346db23291420bc137754bed9463cd383947ef49c74bccf",
+      "is_security": true,
+      "rule_id": "CVE-2016-4055",
+      "scanner": "trivy-fs",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "790519c1c0b21f1fb49cd5e00b9d039547ab463f48c1179d5e4536b6a45103b0",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "7912db9b62bb1fce8baf69811c5492f721c266dd58dbb6d8dec3c6cd5029290a",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "7931d41bdde1b3ad33a4e2034d839a648bc017e633b57e6e0ab8f2865bfef1d0",
+      "is_security": true,
+      "rule_id": "CVE-2026-121481",
+      "scanner": "trivy-image",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "7976d3af8f0198bba7b1b8204f4e1ec405af126440f873e3fd2353340e66db3d",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "79b96999495c45c2db5cc8ffe53b1a50d29dcedc6f7f1bf31f00c49606c1d478",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "7a0e0f2878a9475c82ac1bb596072674b3b90b779225cb9392fb377fb6318557",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "7a2a52757239a77e4e23fdc771663eb7e8a2b31650e09c00432112332e61b770",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-short-revert-string.use-short-revert-string",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "7a72e80fc778762f456adf5b101bfabaf217ed40e2d21c53d207a8049c30571f",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "7ad9605118ee9f6f2ac6129c36e395a0e40c4102eccb7150cef9cb76e6bf5d83",
+      "is_security": true,
+      "rule_id": "js/user-controlled-bypass",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "7b2df5a8448d2d4a23596001d3d67e2fa9812f8766db0305690d3addc03d6b90",
+      "is_security": true,
+      "rule_id": "10021",
+      "scanner": "zap",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "7b571beb3d8c8c7d6d65b3e504455cf499b6441784312bee956e717b27b60adf",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "7b91bfc3bca0c73b1333fb0407fba7a99a41b5cbdade24112a33443310b16f1a",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 3,
+      "id": "7bbcd1a16185099f4130fa1c75fa51518f28cd35ffe5b89a4b5e5677bf00b46e",
+      "is_security": true,
+      "rule_id": "10020-1",
+      "scanner": "zap",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "7c452495f3582d40a00d746282bfab72fc6e2370496954f8fe2bb0ee6ec245f2",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.crypto.crypto_node.node_insecure_random_generator",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "7c8143e61012d9418ca5105906f932ac2c8d38ab677a387cde28177600f4d50b",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "7cfa1a4b182a3549c8f588350d5a460a015faea5128f2cd6a43e6697a67b5209",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.database.nosql_find_injection.node_nosqli_injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "7e5b06d60611e74db5bf86a87d7314e9cb440f507536b2c5d2b99c6337ec5c31",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "7ec80749bb8ef7b29ac5ab864d2c296afa9d15af60e040caaf0a727f00cfeb27",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.database.nosql_find_injection.node_nosqli_injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "7ecfd98900c344a5cc7d56065344ae8baf3bf5237bc787bb34e320b31ed78c03",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.generic.error_disclosure.generic_error_disclosure",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "7ee68157a48017e65fb813773acefcc15ed5238fca8d1c83c9a341142d97cd6a",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "7f3ed2497e59867b15c8b06d3fb70c5f18f52ef8b45771dec6e627a467b376f1",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "7f55ac325b977eb0b268d1b0bfb6fca12d9509b152e29f7bed6d737b5b280760",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.crypto.crypto_node.node_insecure_random_generator",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "7f5fd59c8b0f3e4cc7eb0ba96d0eeae2d63057d619a616fe4581e2a0fe2cdcbc",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "7f7b1f03a461c2647b6162f01ac97807b9f285eeb78a5b869b44f98e6d5aaf63",
+      "is_security": true,
+      "rule_id": "CKV2_AWS_11",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "7faa38bc9d2ec3d50a9069ed5949649c7e95d0d1f4fa1572a13e4528c589be9e",
+      "is_security": true,
+      "rule_id": "CKV_AWS_260",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "8006e3c118d7ac5b3a259efbfd4fe78d338be80b8824b0db32669819210ba579",
+      "is_security": true,
+      "rule_id": "10063-2",
+      "scanner": "zap",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "8044d0ff760bbf13a73d824fcb6554d7c447003264f67abca60cdcb23af82686",
+      "is_security": true,
+      "rule_id": "private-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "806ea692a38face3c879c4b9b8ff1748956517eb738a8e5452597f55d3992910",
+      "is_security": true,
+      "rule_id": "CKV_AWS_103",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "806fe639ca7dd15589b0534cfa4db54b96b56acc281ed83edec12d69914934c5",
+      "is_security": false,
+      "rule_id": "solidity.performance.non-payable-constructor.non-payable-constructor",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "813b566dcd40ff1d6e84c54dc78c22a8a82c9b9d246998e1f89c8483db2bade6",
+      "is_security": true,
+      "rule_id": "javascript.express.security.audit.express-check-directory-listing.express-check-directory-listing",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "81484ede8874ae885886fa77fb3f135cecd6237e57dffd5142f0064396e5876f",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "81cf61f08357712907098deb1b8b41b109ff95e357afe010b61d9a70086f597d",
+      "is_security": true,
+      "rule_id": "CKV_AWS_91",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "81eebc5e6c4ec338a96fefbd08859145bd36104e19ec19407e518638e5988594",
+      "is_security": true,
+      "rule_id": "CVE-2026-114691",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "8242a7d1c56ca3ca79640fefc202099ecd8da2ab4b5618a6f5eb2d8bf8d26945",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "8263e99dd311d286115fd05e5d0667bd297ed7f638de112ad13f7f95e7a9266c",
+      "is_security": true,
+      "rule_id": "GHSA-5mrr-rgp6-x4gr",
+      "scanner": "trivy-image",
+      "severity": "CRITICAL"
+    },
+    {
+      "count": 1,
+      "id": "82a292ed9df399fc6f38a8c2f579c1e47e5bf0b55ded06bf8bc1ae8c431dfaba",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.crypto.crypto_node.node_insecure_random_generator",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "82f7ef976d70ceed0bc0d0a5a74a01e9154d8eb58379630cf3fea730af446c18",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "8316ca280887020577607ea854757090efc712ef3d657f8a0a6074788ce69d7e",
+      "is_security": true,
+      "rule_id": "GHSA-rvg8-pwq2-xj7q",
+      "scanner": "trivy-fs",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "835c653e0c785b121c893a021b8e89bea6b526529835953d5893ae3a85626e8d",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "838e19c3b4ff89f6b48ae738aa9fd597e16b561a3c35eacd3857565845973404",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "83ad9c2f24b70269c218d0af35fac04f24314dc5912203b981680a44556c88ad",
+      "is_security": true,
+      "rule_id": "CVE-2026-41907",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "844e285531ab770643709630e3c763179bd57889587952e19d5a24ae577e8ad3",
+      "is_security": true,
+      "rule_id": "CKV_AWS_103",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "8462c659f0e594f0844d15596637393d0083710716c8edaa93191f607f88fba2",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "8490bdec36e08cf99c6336eaf87fc876171d01d78a649b566faa7e29a4bfa8c9",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "84cedbf60b15eaa3bc3e499122444d6c47b7502e15346cdbd510490fb5e58dd5",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-short-revert-string.use-short-revert-string",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "84fa7a1093c6486ed7ad58e2b8447f156815e6cbab51444f72172b11f7b50e97",
+      "is_security": true,
+      "rule_id": "10021",
+      "scanner": "zap",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "85b0964b98e50382bf8d6b2d2e0ebe0970983f683e64ff2a7afd4aa374d9d335",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "860edf407dce0d9a0397b8907a435c5517e25b393636735e354561a79911b16f",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "866bf038cf4ac9e32024eb92fe55386e477a81676b8d1eefb3a184e6298f2f0d",
+      "is_security": true,
+      "rule_id": "CVE-2026-53655",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "86af522cbd8ec30e41a108acd92070cf7b25b950cf63a633135bfa429070cfdc",
+      "is_security": true,
+      "rule_id": "10109",
+      "scanner": "zap",
+      "severity": "INFO"
+    },
+    {
+      "count": 1,
+      "id": "8767721cc507c437ef621eaf5b9e42b1ce11eef10918cd7cf76f5fe48a6e96be",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "878062f9e16924305e9a54073b10225ce8716657096cf9c778b4b6a5238317f4",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "87b348cb56094966b5edbe79965a8a8064462d13a717e2265ca49281dfffefa2",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "87e1a437478fbae9da745123166a8a521589ce7fcf642df767d6c2c0de479e9b",
+      "is_security": true,
+      "rule_id": "CVE-2026-115455",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "8802e4283c5f3506a57052103b7ada9668a98ff801b17ffe461ffd96d439ebed",
+      "is_security": true,
+      "rule_id": "CVE-2026-63670",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "880415166db4523c7c99d3c6d7b504ddcc3787449e32cdc499456d0558ca2c91",
+      "is_security": false,
+      "rule_id": "solidity.performance.non-payable-constructor.non-payable-constructor",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "891d3a5a92a796902b85e6b590fc89c16b40c7d15a630482ba26c0049695f954",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "893e32e9d2bdf7bf826133bc66cd81cb7e59bfa62e98ab29e33826b86c499978",
+      "is_security": true,
+      "rule_id": "CVE-2026-115455",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "89af555399689231eebd6d42423444574576f2a6bc4c68511526b9a40b8c6782",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "8a895635b2292d8d3aa87f6693f9d5dc8f6c99114e7a9ad26ab508be332a28b8",
+      "is_security": true,
+      "rule_id": "CVE-2026-95690",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "8acd8bc2b84950d1629ebfe57b1a2d569f76276aed16c1eb736ad65fe0b57e46",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "8b16b5ad6a6ac88241c740303964858217f2b9a592d6a4fdb4d5af1c3f4f2396",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.headers.header_cors_star.generic_cors",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "8b45415415daf25f3f2d48786167891b07034f8254be7d7c979fbd8d1400461a",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "8bb8389c44d460839e768f2620b7a41e6f5c092274fae0bc41cbb16acfd04619",
+      "is_security": true,
+      "rule_id": "CKV_AWS_131",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "8bcbde0fce4772e064af17d9f8da05990cf4c6f816757c2825bf402500d90363",
+      "is_security": true,
+      "rule_id": "CKV_AWS_260",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "8bd891d75d7a923788e13c1e68ed438ac8e7804cceb800eb68149bcdfaa9ff34",
+      "is_security": true,
+      "rule_id": "CVE-2026-107496",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "8c3079dcf6c01f68ea73ce6363922c7c325783704c28188775428e9bea117bfc",
+      "is_security": true,
+      "rule_id": "CVE-2021-32822",
+      "scanner": "trivy-fs",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "8c63139e5847c5c3d44b0ce928670eb2a99091619cb09bf84f86bc0c46423955",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "8c6d8e4f92323415773d83a3aab59a70e0ebf0f3d9c6197cea093015500c6eec",
+      "is_security": true,
+      "rule_id": "CKV_AWS_382",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "8c92aac62277ea078c4e18fc0bcb68606d26ab50cea692f3fd1b4a4412563c0c",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "8dd14ed64c8c8eef0852c6a37b2692031614c03c52e52f203ee10ccc5cd2c165",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "8ecc037656624c61fa9527c583c32ffc946f6f7d9a725811a38e3acf12d03c85",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-short-revert-string.use-short-revert-string",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "8efbccab88fc4190fa20d00379a759abde02d6d31859b82fc8e220577c5709b4",
+      "is_security": true,
+      "rule_id": "CVE-2026-24842",
+      "scanner": "trivy-image",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "8f7645a12b08ce5f13e1a84a5752d5237a96db37015836999498423e0607f207",
+      "is_security": true,
+      "rule_id": "CKV_AWS_150",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "9019f0c2cf97f6577878ed2ece289f4a1025e8cf893755e3ec1d63f37cc3aa6c",
+      "is_security": true,
+      "rule_id": "10038-1",
+      "scanner": "zap",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "90af7bd86fd19b39bf298279cd2bbd24d693a1625950dc92ff28684b88d097d5",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "9104e9c5e4559c13a44a25f81d08765614b68b967cb8a2b408f39b8d30477492",
+      "is_security": true,
+      "rule_id": "CVE-2026-115455",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "913db5e55dc8b99a6983303c423e1c2a941422b78c33e6029056a7be1a7e6d5b",
+      "is_security": false,
+      "rule_id": "solidity.performance.init-variables-with-default-value.init-variables-with-default-value",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "916ace067d1e7615ac0aee364da6acbde66a0a2a23762abe16b1d31caed6277a",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "92cce28ed2d44644440fded05b825ae10e181a6dd4cdeb87b1727a6078f07362",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "9444e2dfe5515f853cb95824747b9e239053174f9812609e3dd49905bc41cdc9",
+      "is_security": false,
+      "rule_id": "solidity.best-practice.use-ownable2step.use-ownable2step",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "944ca5449135e58d7d47fc7645f4bdb2e29413eb01e08562775bfd3b4cb248ab",
+      "is_security": true,
+      "rule_id": "10049-2",
+      "scanner": "zap",
+      "severity": "INFO"
+    },
+    {
+      "count": 1,
+      "id": "94aa617647679a4679c167e9cfd1d203dc0a00d8dd51060fc204fbabf9913caa",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.database.nosql_find_injection.node_nosqli_injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "9545d917b0efd852cb7012de91c4a79fb4355d52d554651b090c5d8760a97201",
+      "is_security": true,
+      "rule_id": "CKV_AWS_260",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "95491f9bf9d5dd114f946434ce1b32498ddeab980a435359bcaad48580c7ba8d",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "95db994a3ee73bf284339dd124ddaf91337bdb470ff215447500773b1dc3b319",
+      "is_security": true,
+      "rule_id": "private-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "960806e1cd8249b438b481309d0e5d50474642c7eac686867613e19522300a31",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "962782413bf86b14241b51804cd22f89a1521d3d17be5392afb70082f620167f",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "97012a7f6697841593ec579e31e968a8e0b2049ca1c07e7249921e5fcae36499",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "9740ccaadf6cbf58abc8ae6ef4f4c46a8147be92978994cbbb5a6d8df7154d26",
+      "is_security": true,
+      "rule_id": "CKV_AWS_336",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "97a6f357ae6e77bf1cd615beee1dcfe499d4c664c114083b112f4ca1d15436e9",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-short-revert-string.use-short-revert-string",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "9808fcb486b61fe554f04b55dc479be6882234bd658f87c3de37d31471361c5a",
+      "is_security": true,
+      "rule_id": "CVE-2026-59871",
+      "scanner": "trivy-fs",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "98d9f9884f559616f7c14d50fe6487929db4d3f29e570faea855cd5219a855d9",
+      "is_security": true,
+      "rule_id": "javascript.express.security.audit.express-res-sendfile.express-res-sendfile",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "99579f4d7a9a0f1850d0f61b372a792d2201086c557b2ff99e25b7e06e269fb2",
+      "is_security": true,
+      "rule_id": "CVE-2019-9192",
+      "scanner": "trivy-image",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "9a0884c48c312d1a832818bf46a103b5850868f2c44aa32898154e3f54ca432c",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "9a1b032548e47c48a070fa3946ff2cbd8e00e68e045397bdb299a857259cc962",
+      "is_security": true,
+      "rule_id": "CVE-2019-1010024",
+      "scanner": "trivy-image",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "9a8c85d20d7fe062012d0341281145827b2adfb7fe377568dc571662177331a2",
+      "is_security": true,
+      "rule_id": "CKV_AWS_382",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "9acbe6f976026bf44e030e2ee9b3e1ff501255525ead75914cdc88de0ad1acbf",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "9ad9b17cc7ba4d26aa8e907c9f350dbeb204b56bbb5e61ec70796736ac220a80",
+      "is_security": true,
+      "rule_id": "CVE-2026-114691",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "9b10ffe66bb5ee4ac6fcef3df4550801577498c680b58eada2c7493d068408db",
+      "is_security": true,
+      "rule_id": "CKV_AWS_394",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "9b14775d83b0601242c266e64ed79fe51f7c985046e382da807f6854ae4d5e89",
+      "is_security": true,
+      "rule_id": "CKV_AWS_130",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "9b99036c3d340fff5d8d80f36b53f975a501f0c0383c3dc936a8801947167aa9",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.generic.hardcoded_secrets.node_username",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "9be2c45b3d8ccdd29e457e35de852ac1bbcff5af87c47b491e5fea30cccaec8d",
+      "is_security": true,
+      "rule_id": "CKV_DOCKER_7",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "9bfc717844f629e43686c3c3bb5641ac723c2e4373d129fbb62a07cc578ac123",
+      "is_security": true,
+      "rule_id": "CKV_AWS_23",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "9c42c86d6514e307607f26313aa84b06074e5914f0175812f4f31f7c2070b3ee",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "9c848b2503a692dffe7dc2f14a713c160ef40f0e845c74e3c6701fafd2eaee37",
+      "is_security": true,
+      "rule_id": "CKV_AWS_382",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "9c9499546ff936f1cd9ae7534b0e46075e8510a8d4e2e5e9b8516cd5781d94be",
+      "is_security": true,
+      "rule_id": "10038-1",
+      "scanner": "zap",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "9ca85abd753e2ddeaabbc5c01e8ea124344ef427265b4a859c9f48ad12391aa8",
+      "is_security": true,
+      "rule_id": "CVE-2017-18214",
+      "scanner": "trivy-image",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "9ce803bd37daaff20593dcf284c68bf3431ae7b8256b9a9439bcf51d23b9f162",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "9cfe3b9f672faaf30f8fb9429dc0be281538ba358db1c8a30c9ff0b119567291",
+      "is_security": true,
+      "rule_id": "private-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "9d42659581e5d39392c8bf27864aa78667b3c366ef216c0bcaa59c25e706e2a9",
+      "is_security": true,
+      "rule_id": "js/file-system-race",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "9d6ef9b1178079fe3c600f43f07fb061c7930f1c3924bde75b0d06db11d3d65a",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.crypto.crypto_node.node_insecure_random_generator",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "9e2eefe0e108e86272724c016d0fd96a528c8de74f45dd72c7697ae7bf10ed7b",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "9e96669a87ca3c1870b02c88a5d3524d77047b000948679afc77e476e6b6572f",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.crypto.crypto_node.node_md5",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "9ef61fc29991920f96e104b649a6936ccf2ec336ef22e110ef2c09672aff02ff",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "9f309fd797c0a2a8b7c61d11f1bf16a8ae9817742407680f1906c27c3e9633d0",
+      "is_security": true,
+      "rule_id": "CKV_DOCKER_2",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "9f6503b52ed1254c3b18b0924a78a055dfa5369d533126a033b95633cdcb9339",
+      "is_security": true,
+      "rule_id": "10098",
+      "scanner": "zap",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "9f8645a221bb27d760feb5902d132bb87805f0a980809c1eb04b56b91d6eef71",
+      "is_security": true,
+      "rule_id": "CVE-2026-126765",
+      "scanner": "trivy-image",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "9fe3db6f549f5027ed436d0cf721c224912917cef83ebdd7e6469066335f2056",
+      "is_security": true,
+      "rule_id": "CKV2_AWS_11",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "a049d77ddcf3b71a7b24fcaedb2f0d66d94d80ad50867ee0ead906f560be8cf0",
+      "is_security": true,
+      "rule_id": "CVE-2026-29786",
+      "scanner": "trivy-image",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "a116fe0b81c4286a5155bba1b9633b20b1f9a2911eec5770f92bbfc3a976e361",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "a141f264eddf36d0a23cbd1f1118f88410f73246a429b2f446d30b1cf7beabac",
+      "is_security": true,
+      "rule_id": "javascript.express.security.audit.express-check-directory-listing.express-check-directory-listing",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "a160f7a34a34163ac5004ca46d1c39f14b0c76799b813ac5b716cef84a2960b4",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "a167c0910096ff066e044c605cbbe2c9cc11d18f71e5c324e3a705c299aa4139",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "a1864854e32d90c7cb70193e34ff4d0557191923cc1dcb436c859e963e476988",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.database.nosql_find_injection.node_nosqli_injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "a21604dab62c0e6e7c177bcbbf4e232191778fcd73793aed7f2230ceafbb579e",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.crypto.crypto_node.node_insecure_random_generator",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "a2632e4e2cd76d94d01da22423e1f5eb5be599accb10c3257ea161d51d30d5f9",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "a2a88bf592e693f207b747c8ce272aefa1a4850ebad7740d2e698db32430a854",
+      "is_security": true,
+      "rule_id": "CVE-2026-113661",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "a2b7a1c72bc330044f005bea1f5e69169ec6874acdc826406e99eb19bfbc6099",
+      "is_security": true,
+      "rule_id": "javascript.express.security.audit.express-open-redirect.express-open-redirect",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "a30df5416551e5c9eef3807a56a53d493cd546235236ed3f2b49ce7988abc77a",
+      "is_security": true,
+      "rule_id": "terraform.aws.security.insecure-load-balancer-tls-version.insecure-load-balancer-tls-version",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "a397897ac1b3ff1957210b730b2cb3bdf4a7fd97e74996788f42987c64d3da1e",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "a3ab70329341490166908a6caa49c33c954dad86ade7bdb94b8f9d30082d2adb",
+      "is_security": true,
+      "rule_id": "CVE-2026-59874",
+      "scanner": "trivy-fs",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "a41017b872afbb64a08397d1343ac65824bdb1a8ce717ee22f56fe1864636de6",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "a4467597824ea78e476343e9a50abf1be7ecf9fa9ccb8f7b5077c4f170c0e54f",
+      "is_security": true,
+      "rule_id": "90004-2",
+      "scanner": "zap",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "a4745204e8222fd62fc38eea78191fcc35bb2893b92ce130f71dd7747c0cf331",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.xss.xss_node.express_xss",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "a4a2dd736a635b7f176370ba524f6d3067fdf6630a70e7322805a5aeb757ad2b",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "a5b00923eae9809b58940eca8af5e1d48171b4319bb8873923df57b86b3fc584",
+      "is_security": true,
+      "rule_id": "10049-1",
+      "scanner": "zap",
+      "severity": "INFO"
+    },
+    {
+      "count": 1,
+      "id": "a6ad3fcba7cbbd72188877663b7ff8872fe6b5870c93e65e8d58e4d75297917f",
+      "is_security": true,
+      "rule_id": "CVE-2025-14505",
+      "scanner": "trivy-fs",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "a6b61138d0838ae54d75f672fda0b9f55c37f362286df73434d746c52233dda2",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "a7535a3a50a0a6dc3298bd56d5002627dddd316e32dc3f0587dc4c31cbd270c9",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.generic.hardcoded_secrets.node_username",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "a775080491c77bc6bb9a3411adb079e5040f23d85d7af520e3688aa54d19902a",
+      "is_security": true,
+      "rule_id": "90004-3",
+      "scanner": "zap",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "a88b12dab2953173aacb147cfbf5831afbdfec9e7100440087dcd43550cd6ed8",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.database.nosql_find_injection.node_nosqli_injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "a8edc90884775c87316b9b9c289466ccdc700f86beff08a2d4776d0f7112e81d",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "a9742043cf04993797fc1d1be6c917f9b006cd08c9b78c9910e84f4689dcb28f",
+      "is_security": true,
+      "rule_id": "CVE-2026-114690",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "a98b8ff92f2f24f90c5aac0fdc6bf359802d3f14388312a039e0808d25e19381",
+      "is_security": true,
+      "rule_id": "js/sensitive-get-query",
+      "scanner": "codeql-javascript",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "a9ca843e609617636b5fb961547f47135b320190672b058fe39a12ab5ebb726d",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "aa7c38b797411323feb4da9b95be775ced6ba7db2107aa2413ab7589dd692bdf",
+      "is_security": true,
+      "rule_id": "CVE-2019-1010022",
+      "scanner": "trivy-image",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "aace16706e8db8476b39e02f21ac5dda9a28f3b7a705ba75bbe00665026911a2",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "ab38c5005b834d17db11606c0642d0c67ca28d89c834e20278a5791134c22b2f",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "ab4947b446a5bafaa8bd553233aa3ad6b14d183cc693a6ea1fa187ff9e284708",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "ab5778b814413927be90f040b30204e6505e03addc714d4798b08167350c4e16",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "ab9f5acf7f79f0a627a46760cfe501f0bf216b737844f9ce25f55e7286d0d8ee",
+      "is_security": true,
+      "rule_id": "CVE-2026-3449",
+      "scanner": "trivy-fs",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "aba9dc1f0558351703db4a3913b2df65559d85cebd5a8402c057ba56347b60f4",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-short-revert-string.use-short-revert-string",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "abe117e89a0c2af1d833ff764bb155fe5ca2b27412f8ec1c56e9c5467b61748f",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "ac8e1d50399fc77071c8a87d7b41d2f9d4e416fc503067a324afff8122893a70",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "ad3bfb9a42c4836678c1188761e7405e75f076bc345f89f768b6aa5a63e954e5",
+      "is_security": true,
+      "rule_id": "CKV_AWS_103",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "ae9908349877437585d36004dd91a76e18b89291931a3358fc0985e6f0298eaf",
+      "is_security": true,
+      "rule_id": "CVE-2022-23541",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "aec502d2f933ae20f37b4fb108feb389ce045a7fd2579805ecb305efea6c6571",
+      "is_security": true,
+      "rule_id": "CKV_AWS_382",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "aec624f250addcc5c0b00f5cb585865217439776e268f2e73a4f8403b29ed906",
+      "is_security": true,
+      "rule_id": "DL3059",
+      "scanner": "hadolint",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "aec791bdf8b346300b72d0427a07920333c458dbb789c7b0a9aaa2c8c3168749",
+      "is_security": true,
+      "rule_id": "CVE-2026-102010",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "b00283d549eeec379aa37ec74ff4da1492058794be7e7979f39e392cdb987b49",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "b028bf2ed69bb4bc26bb5dbf838ed6f14cd8ce2fd09d49084be8ebcd43f6928e",
+      "is_security": true,
+      "rule_id": "CVE-2025-65945",
+      "scanner": "trivy-fs",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "b06a9902ac37dc17d3afdce6cc55cb2f351ab3522f61b98e4570f5d8f2078a91",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.database.nosql_find_injection.node_nosqli_injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "b0a46a5980ded4971d081d5f8ff9fdc791ad2b2acba89756338879a847ba4aa2",
+      "is_security": true,
+      "rule_id": "CVE-2018-20796",
+      "scanner": "trivy-image",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "b1bc4f280af4a50e9acd9dd6b253f23d1c0522ea3c6e91c6fdf9f7d479e26042",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "b1e39caa4080c3cdf58a377b2bda81759a8c30af8b7a33d65c495b74f37305f2",
+      "is_security": true,
+      "rule_id": "package_managers.dependabot.dependabot-missing-cooldown.dependabot-missing-cooldown",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "b21bd690635a73e01031396efaf9e9a01cc3ab84c4521f3093b41669de55ab23",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "b290e548ff1a51a85507d4664c80c1c7b776fc1fd1f2cb14379965be300098a5",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "b49556de7cc75a9f8b883b2b8d1e7b0adf617b843da79106ac218e0334e243ab",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "b4b9efdaf758f7c63110808d868583ebc84d46fcebb1c8e176c108bb323e0374",
+      "is_security": false,
+      "rule_id": "solidity.performance.non-payable-constructor.non-payable-constructor",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "b514ded54f7109390c2420e1294ae2736ed019ca7b4a3dbea295d67b12f7a978",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "b5b852f2482a73b0d1edb7880a3f7d2d415854b296a325f05b85be4c157453e5",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "b6542c2f04809575aeb87a4994c8f0a4947c24488acbb4322d520a18acc7dc41",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "b65ef0b02d27cb103d42d40988274a48bd49f75e0d5f9380d4d71ed2b4d84909",
+      "is_security": true,
+      "rule_id": "CVE-2026-48779",
+      "scanner": "trivy-fs",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "b6b2d17dfa0e0b90ed05867d968c6421e8e2b3c50106b460a688d87c20d71fa9",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "b6cf7205f32cb3961db4a37de72616fbc6a302108528ab36a329ea8aa4b3abcc",
+      "is_security": true,
+      "rule_id": "js/user-controlled-bypass",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "b6f7d768e9993f48983023b3c1bf5ad73911ceb169f363558fa1f9d5f66617b7",
+      "is_security": true,
+      "rule_id": "10109",
+      "scanner": "zap",
+      "severity": "INFO"
+    },
+    {
+      "count": 1,
+      "id": "b7e328527be8d048ff01f77fca79427f7a5ef1f3c0f94e36c4fcfe46dd30f135",
+      "is_security": true,
+      "rule_id": "10063-2",
+      "scanner": "zap",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "b95af779a5f4c66303b56b3c7315ccb9da695e054c098a38fa11f4c2e0132997",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "baee168d1a81ba70d8d111df6e00f5ded9fe39692ef080c5023087741d86458d",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "bc31436a39b4cc1bc55be62ddddc864813a9b847528af3ce8b4805d325a22126",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "bc38299e86dfa8914e9cafe7611037fe549088b70b0c3ea8e876af29ef267ee2",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "bc3fd1cd28e3335e9565ce44abd7625f1d686d464205a2d878846c97a4a64ccc",
+      "is_security": true,
+      "rule_id": "CVE-2026-95691",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "bc9ed7c8c6d699eac096088b4c84432934afe22d0086f715f2307094c6c4990b",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.database.nosql_find_injection.node_nosqli_injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "bcd66624c3549edad2091b5085fd13c0d806441b14eed43dadb5ca6831470eec",
+      "is_security": true,
+      "rule_id": "js/incomplete-sanitization",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "bcfc62831d4cd413dcc16b1f4c44d34f0f92fa73acb16cb9153d8b41e7103f8d",
+      "is_security": true,
+      "rule_id": "CKV_AWS_2",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "bdd0e11bfcb1710dcd8d100c67b74d510230d6fea8936c8d111cd9051c03c642",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "bdd35ee80ae8af90a52b16003415aa4618811bbabd7c696c3015939623cdee1e",
+      "is_security": true,
+      "rule_id": "CKV_AWS_23",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "be36e1b61ce0387fb5d7814c04d8f64e086ba5da82f389f2a58a4bd64e576bc9",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "be37911dc73308a75e1acbe957da91e3ade8ad2044a07e20f78d4b49db60fcf7",
+      "is_security": true,
+      "rule_id": "10028",
+      "scanner": "zap",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "be4750dbd86051fd94766bd0dfee887d4decdd53c15488b89ac3c299062b728a",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "be597459b28571cb84ecb39b728227c0b8e28434bcdfd5332137c7768b6a9e1a",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "be8c2ff7b1f1d15697f49afd764616767848f9ce4794bed2072d1eec79b4d27d",
+      "is_security": false,
+      "rule_id": "solidity.performance.non-payable-constructor.non-payable-constructor",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "beaaf764ea3c37a2f4a4b33568e71683d7ce34e204f95d86615c3311ac622876",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "beb066baa233ce5d9ded59f9e03efe3ae13f750a7302c75d57c09f011212e34c",
+      "is_security": true,
+      "rule_id": "CVE-2026-73566",
+      "scanner": "trivy-image",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "bedbda1c70b674668907e9266dd2947461b10939992a4ad6826d0739403e9c65",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "bf69891760a2400b8a797fb58d4a015eee3c0deaa87d39bb267097e8cc411ff8",
+      "is_security": false,
+      "rule_id": "ajinabraham.njsscan.good.good_helmet_checks.helmet_header_x_powered_by",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "bf87be8db5136503b43a106b6b281eb3acf62ec11781c7e948eb08238fdd3f5f",
+      "is_security": true,
+      "rule_id": "javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "bfc567198138ab49f11d2fc2304c66cd88f6372733aa7a50b41e7828ac548c74",
+      "is_security": true,
+      "rule_id": "CVE-2019-1010025",
+      "scanner": "trivy-image",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "bfe4df914292b2372d06902f9bb6cbf665968a6cedac90f7baa3ebafb76a171c",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "c01a336ac49d46aef0c4faab549b71a34b7a3e2938ea1ac591a083371e3de966",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "c01aad08105fcc44a44e953abbfba0dfe9977dbe73e97ae41d3d706928644d1d",
+      "is_security": true,
+      "rule_id": "terraform.aws.security.aws-subnet-has-public-ip-address.aws-subnet-has-public-ip-address",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "c0544088adc96c950e2d2f9def6ac1435a294a3e33f4372cc2a57014e3ecce43",
+      "is_security": true,
+      "rule_id": "10049-2",
+      "scanner": "zap",
+      "severity": "INFO"
+    },
+    {
+      "count": 1,
+      "id": "c10646fb3f7b14e3dd00f24d8be581edc52264f4586ced2ad705c224890388ae",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "c10cda4d807f484082ded2bb28c4806ea5eae0d653936225fc4cd868f14f0582",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "c132bd890af695ba6cc217f801c5f3f4d00818465157a33b573fc0c01109a0a6",
+      "is_security": true,
+      "rule_id": "CVE-2026-31808",
+      "scanner": "trivy-fs",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "c1af8a3528f0511332a2d9fc3399bc9a384555787ac082aeaa02fd6123545790",
+      "is_security": true,
+      "rule_id": "CVE-2021-26540",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "c1d0469a65122e19a4409e334e8ed4a91bc69a3c504cf925ada2f9dc4a44f305",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "c22ff2b857ccb48b7cc636750f34725f4ff884cf113679b7693c5f84ecf8c456",
+      "is_security": true,
+      "rule_id": "terraform.aws.security.aws-subnet-has-public-ip-address.aws-subnet-has-public-ip-address",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "c27ab07a4f2285f99e49c115f0d5f6e23966a64f0100765832cf488c03cccd99",
+      "is_security": true,
+      "rule_id": "CVE-2026-63670",
+      "scanner": "trivy-fs",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "c2c9898c7fdfdf2c414e4b9f4406dfe152c93ba01927c3a5121089e39fac695e",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "c47de573e159e369699c52e73ad15dc9929efaba9ef864224f745c16e4ef1e0b",
+      "is_security": true,
+      "rule_id": "CVE-2022-23539",
+      "scanner": "trivy-fs",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "c4c79330c854a5677ea3c7969d94b8a49f4a623a6a6b6a48c5135dfbccc2beb4",
+      "is_security": false,
+      "rule_id": "ajinabraham.njsscan.good.good_helmet_checks.helmet_header_feature_policy",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "c52744e810892c2db5299cc1dcac0cbd6e500f803a878d5acf85eb0dac0c0c26",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "c5bfe7b18f2dcd75a56d617e819bd9b880c7f6894cd56d0a664472549abd1c3c",
+      "is_security": true,
+      "rule_id": "CVE-2026-88822",
+      "scanner": "trivy-image",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "c628a8e4dc8b704d474e679376d4705d21587dd4c6571634a5efc0df10ff4dff",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "c62bac965a7880a00653194530f08dd61ff0e5a5866e5e919b19e24f67b701a2",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "c6300a994f232933fedbde1e1feae4a4ae379fb0ee698a38cdc60d3fb0dad8bd",
+      "is_security": true,
+      "rule_id": "10063-2",
+      "scanner": "zap",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "c678dbc30a6321957b6bc274a6fb061279c2ec21f7f95db2ce5f626a38e619bc",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "c6a5cfc3bd57c84cdd331fc0fbb76166fc2254353ffb5484c81bb047be191453",
+      "is_security": true,
+      "rule_id": "CVE-2021-23337",
+      "scanner": "trivy-fs",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "c6ab8fe4dc532e9183e1226f749046acf74a0fa880f2e8692266f854740b1d6d",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "c6d3ca97e1fe2123be31a569f0db795258cf390b035f7471eb80f54248dc27b4",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "c73a7f4de5fc676e46ac63df4b77f56707475db6f92daaa8f117b85d8f4e8cf5",
+      "is_security": true,
+      "rule_id": "CVE-2026-107493",
+      "scanner": "trivy-image",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "c73c0b1ab5445a82d21b7325e96de81f6138da9eab2b2b04f1301e70b5666b8d",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "c73fcdc9a0c3d94f925702fc37413224c4e8ed6bb2bfaff4d1febd8a297a4250",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "c7df2dd3878f355a65316c1346ae8420b130f71ff0b4e99694c32fa0f1d43790",
+      "is_security": true,
+      "rule_id": "CKV_AWS_338",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "c84863b39a38306edaf634a8a20e4b601e5820cc3daf298ac3dca90782205b68",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "c8bef8468a1ddd384dfe15c10335429fbc9bab88955a9a3bc2180cd7feae02de",
+      "is_security": true,
+      "rule_id": "10063-2",
+      "scanner": "zap",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "c8efebfcb937808d27bb533ccfc2eeb2417d52c91115d6fba34788a76493baa2",
+      "is_security": true,
+      "rule_id": "javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "c95ae4f5aed3cc088313e26af8d925dfecd73fc4a2117acc7bb2da856b7d6b47",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 2,
+      "id": "c9bb73d68e395bdf255d94735b56d65e53d1b16dc5f2062a42862b4b8bde8796",
+      "is_security": true,
+      "rule_id": "CKV_AWS_130",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "c9d56471515342dcbb332edca353dfb7740e283363d65c664832066fab7d8695",
+      "is_security": true,
+      "rule_id": "CKV_DOCKER_7",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "ca326e6871ea705846a5a8373bea383a285ed34f88fe6fabfb4f8cb19e920b9c",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "ca3cad56ba99fc877f2552d75e426ca0b036b8bcf7c4f65e9dee42b871bccbc2",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.crypto.crypto_node.node_insecure_random_generator",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "caa08d1dce7f7d7eccfb0b5597cb802b35d17cd813c9c3540a9fe6589064b167",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.generic.logic_bypass.node_logic_bypass",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "cad277acd0cc5ab496fe8a46ba23827a40a5bd8cb713a35a05c6cde58c39fc64",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "caf00fe2e58e37cbda42421e4907faa4cc0f439ee865dac52a6e8f7ed7ddf0b7",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "cb07723126c191f5d58414a1314342bbc41e5f5a73db9f67ed512b82b1603ec1",
+      "is_security": true,
+      "rule_id": "CKV_AWS_382",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "cb4a5065b98599387dde6bd54935eee5427b0eb9ae7bb9c4510ffd343d64a8be",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "cb6f2c682933800c80c2531e5bd424671855caa4d0d0d84777cfa4aab27c2fc3",
+      "is_security": true,
+      "rule_id": "CKV_AWS_23",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "cb81af26f0fd44ab40ad56df2add745784e837d789300b9aaf13fc25b0b734ae",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "cbc11fff5a82c85d51e92157eb33bb1b16271f53fa3ce87ae7551a807bb23029",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "cbf5f6f05c204de891fca998c9cd8471e598f0b39e8061a167e002746f83711a",
+      "is_security": true,
+      "rule_id": "CKV_AWS_394",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "cc0f7bd70dce2d66c41b0864c62dc827c7153c063209835f37102824b84b3d09",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "cc48732bca6d3cdbf19fc83d041eb33365c4b0f140d1cb7a9eb25b0bb1f15174",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "ccb216a9a8acdb6dee8d7c2ca79633ce5618e3828052aeae52b30bb6e11eb0c1",
+      "is_security": true,
+      "rule_id": "CVE-2020-15084",
+      "scanner": "trivy-image",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "ccf0116edb211e69ed9615d627a350a6ecb3c09dbe9807cdf807087748fea03e",
+      "is_security": true,
+      "rule_id": "CVE-2026-73566",
+      "scanner": "trivy-fs",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "cd1d7f37e14be1c7ea6f4fd84bf52b3acc9d4fde2fd17e9963077b24914d9a1e",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "cde612a49a1f1f9a387f2a9fc16724f97a29cdcf3e8f29ce3a51527077d59d94",
+      "is_security": false,
+      "rule_id": "solidity.best-practice.use-ownable2step.use-ownable2step",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "ce28762305db9b120fecdad8d15ab5942c643da09eae3f2cc6db4d6c4edd989e",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "ce3a77018269d0d5fc2b661a444ef5d4d069c282e23b178f3914130cacd467d4",
+      "is_security": true,
+      "rule_id": "CKV2_AWS_28",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "ce4e99feea530d2c3878b21b7d59e04f8b615af4932551eb39158dd763486361",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.generic.hardcoded_secrets.node_username",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "ce5f2498976c1c2d86fb61db85d6a0b3f2b8022d58c86ba8bd69e4bb4b434a4d",
+      "is_security": true,
+      "rule_id": "CKV_AWS_91",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "ce7ad63ba6e70bb99a35bca7e3d1111e6f2b64ad686b425662a7626b0fdfe4ee",
+      "is_security": true,
+      "rule_id": "package_managers.npm.npm-missing-minimum-release-age.npm-missing-minimum-release-age",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "cf63f46b4eec0fbd50ce681a147d4cffd2ff31a7b88a440dcc2a478d075d1ad0",
+      "is_security": true,
+      "rule_id": "javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "cf9b7cdfc865a279a4bae7024f845b0a94a3a4039463357bbf4d3bd83ba07f24",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "cfa4c977a4c8fdf1183a59893c007e5359d60de95a25b09d13361a6b8d390bee",
+      "is_security": true,
+      "rule_id": "CKV_AWS_184",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "cfc28e53aa86ebc3ed68a3d810cd845792a8e50794a5cfcee4678cedd18a3ac9",
+      "is_security": true,
+      "rule_id": "CKV_AWS_184",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "d00f33716273187b0035eacae65cc3716c05e40afc93f5456c477a83e1fc3a5f",
+      "is_security": true,
+      "rule_id": "CVE-2015-9235",
+      "scanner": "trivy-fs",
+      "severity": "CRITICAL"
+    },
+    {
+      "count": 1,
+      "id": "d09513e340a8da2999996ad14b1193ae5d3d85a10b2381b3fd9839b0a4aa5b54",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "d12c19e12c1c82ddeabb69ee7dbdcfb4cc48191da0b3fd69adb9ccf72308ffa2",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "d13de3dbfc2026b4d37af62b8457be79a4ca3d17043b924ddf2f0c04f0fdafd5",
+      "is_security": true,
+      "rule_id": "90004-2",
+      "scanner": "zap",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "d1efa025b2cb457dffc4c06114e599eed88af6b208f2efd8da24f09f8e248afd",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "d2662ed3d7398907994f7f656f57b5cee11d3b6d3a01b54bd1d4e5e2cdd57524",
+      "is_security": true,
+      "rule_id": "javascript.express.security.audit.express-check-directory-listing.express-check-directory-listing",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "d27ce3412f039f7c50b27581c7c211dcfdc13aaea903d6bd541d69998862592e",
+      "is_security": true,
+      "rule_id": "10038-1",
+      "scanner": "zap",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "d2e5eff077aa3da3852377eaa94c6f30fcf4bc0df737c58beb4601a76557e75d",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "d3a8c0f9b1982f87fdbef6d4e6a6d439e5e0b26090ea417df473db208174e996",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "d437e79c11fc97c3d62144f261d6dfe6de51ce2019b0bc96cd31fd0ca7bb2c24",
+      "is_security": true,
+      "rule_id": "CVE-2026-115456",
+      "scanner": "trivy-image",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "d449b0e6b85f901732d973dd595a62f710ace1ba01ab82c43f11d78abc5eff99",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "d4562c306a61995a8c4283746cec5344b92629a9e2e3069d1e305ebed3a414c9",
+      "is_security": true,
+      "rule_id": "CVE-2023-46233",
+      "scanner": "trivy-image",
+      "severity": "CRITICAL"
+    },
+    {
+      "count": 1,
+      "id": "d46fdfc384d9a609c9756bc7d2dc91d14e4e42ab84ef1e033adfa8be10dfcc14",
+      "is_security": true,
+      "rule_id": "CKV_AWS_91",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "d4eb4316f1bd614d07cb05c8476f88e52af9cfb3fb324ef4d8a795fb879251b5",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "d4f26be760db78cec97dc6cbb5599a3bc2cfcaab1ab34c7fd212a6465bb85ad6",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "d57ce52fc5672044b5abb0ee6396a22e2595ceb961d85afe544533c1cfd11b81",
+      "is_security": true,
+      "rule_id": "CVE-2022-23539",
+      "scanner": "trivy-fs",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "d5b1081dd0d71bb434b837acc13076310014c6d37891a54ddb879238e1db093b",
+      "is_security": true,
+      "rule_id": "NSWG-ECO-154",
+      "scanner": "trivy-fs",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "d5d2ce3d1a7bab66d128c89364cc2335eb71bee109c8e40a58fc5c252ca6bc7d",
+      "is_security": true,
+      "rule_id": "10109",
+      "scanner": "zap",
+      "severity": "INFO"
+    },
+    {
+      "count": 1,
+      "id": "d5d39dd02b886691f398165152b39d477ec93f9ee40284dc5dafbcb53e0dcac8",
+      "is_security": true,
+      "rule_id": "javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "d78348dea12c2651d23270ef74874b0c7b6f15e85f19540c585c543ff24a23f9",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "d7a33e7f0a9eb20feaf4e7108372a707c64b6ff228d0459a93233a4e8e071b6e",
+      "is_security": true,
+      "rule_id": "CKV2_AWS_12",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "d7af2a79077cf34665ac69a03a13304f44287dbf8e11b1eb95c8a3681933cdba",
+      "is_security": true,
+      "rule_id": "CVE-2026-102010",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "d7b32ff34abca5018297ca8154c063b3dfd2ec29ebbef6010620679285c22786",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "d7bf3a929e9cde11c561efe45962950c5c5e886531d7269427eef8cc0ea4d1cb",
+      "is_security": true,
+      "rule_id": "CKV2_AWS_5",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "d7cf53f33771a54a7c93fa9f0cc9f7b96da7ebc183636825a31bbb154efd2542",
+      "is_security": true,
+      "rule_id": "CVE-2018-16487",
+      "scanner": "trivy-fs",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "d828a3471b592196213289d3b083f96dfd6a3f9dbd7cd8c48b8cf4796ab9d22f",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.crypto.crypto_node.node_insecure_random_generator",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "d83a6be631a5ded966cce2944482521c0a71172fa3049168c4f2565e75b8f63e",
+      "is_security": true,
+      "rule_id": "CKV_AWS_158",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "d92862d365a989746272c3c075fdbab8ad77f1f6be7d0dba707f868721324f7a",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "d96cd4981d8b114d3e24aa0496573b2e430f506bceed29cec4898defbc8b4da5",
+      "is_security": true,
+      "rule_id": "CKV2_AWS_20",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "d981283698c2b0551ce0ff9a45d3fd594bd2c6129821515db9063e6fd7440ddb",
+      "is_security": true,
+      "rule_id": "CKV_AWS_23",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "d9fd2b8d1c25c3f142c63690cf32af5abd823a6b44385cd38dfe0c592dde6afb",
+      "is_security": true,
+      "rule_id": "js/incomplete-sanitization",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "daceeca5333b238b541166ef09c5564000fe274a4cadd0d5962145a77c04d39b",
+      "is_security": true,
+      "rule_id": "CVE-2022-23539",
+      "scanner": "trivy-image",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "db2e8adfcda5b5c348316b4805966a3c846334cb458f66a7e75822c4fd47aa88",
+      "is_security": true,
+      "rule_id": "javascript.jsonwebtoken.security.jwt-hardcode.hardcoded-jwt-secret",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "db4301e36d31a88376fa36b49c600783c8c41e9ce76c5a8023efc515e4c3ee0b",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "db716ccddf64eb3f96ef51d64f31e87ea00b09240161230a0eb1b910099da874",
+      "is_security": true,
+      "rule_id": "CKV2_AWS_11",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "dba4951aa46dc556fa17e8ea230c1d68a4038d3f428bafe1285f8bcdaff565e6",
+      "is_security": true,
+      "rule_id": "CVE-2026-59873",
+      "scanner": "trivy-fs",
+      "severity": "CRITICAL"
+    },
+    {
+      "count": 1,
+      "id": "dbfb1318a50d464e10f769ea2ad2df9aa67510cc001ba0c05052c25f9a29f121",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "dcd978b82d1e3896bc276df994b725a6190c005cbe972a9764c3b0e98745350e",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.database.nosql_find_injection.node_nosqli_injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 2,
+      "id": "dd4e583defbf456932261903e6044863782c29249d03134a12912872842526ea",
+      "is_security": true,
+      "rule_id": "10096",
+      "scanner": "zap",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "dda2a3db4b97a38b10420edc7f15d30d341027b59f37b3252edbf7aeecbcc445",
+      "is_security": true,
+      "rule_id": "CKV_AWS_394",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "de1b14bb77e306526a14d5ba26e663932a0a1505af6514069db8fb608a518e33",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "de1d82499b48c603e1f96d9fef84a2a5fe54bc60139c18d2ed85a1a810afc413",
+      "is_security": true,
+      "rule_id": "javascript.express.security.audit.express-res-sendfile.express-res-sendfile",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "dedebc1b4d7d16262b2a142f48319eb78f4336280f0d6402be8c33fb6db5a9cb",
+      "is_security": true,
+      "rule_id": "NSWG-ECO-428",
+      "scanner": "trivy-image",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "df3ec0c52bf328f77cb7635995722fe611b48e898642899be9addd6a863834b6",
+      "is_security": true,
+      "rule_id": "CVE-2026-102010",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "df4caa57bcece676649ed1b1643984d4927d8834ba6c3449669b5c7bd5cd7f7a",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "df6e29018475164c14299c8ce989df7fbb4712d848b2f8eeed0b97e3c1809440",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.database.nosql_find_injection.node_nosqli_injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "df91a8883a04d83a739f6fdbab86a9407865fed1ba0d7ba00c975a41f9f20c77",
+      "is_security": true,
+      "rule_id": "CVE-2022-23540",
+      "scanner": "trivy-fs",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "dfaa135f46d047d50dca9185bc8c50c60e9a6d7f3d41def833eeb6113d58c513",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "dfd71bb7617f58688c10201d83f5e30bd1412984e3f6a6600f1b6591dd75eebf",
+      "is_security": true,
+      "rule_id": "GHSA-rvg8-pwq2-xj7q",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "dfe3e07664c829ae6b5e19053e08229d8e797b6b105d63e43cd9d2d5295e202b",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "e00f679e1bf4a4b215e7aaa82d1f9ca9cfe377226df525fefd27695d29199a8b",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "e04e5fdce0a682090b4a39d836ded16ffedda253b8bf0c33293f805cb688f6da",
+      "is_security": true,
+      "rule_id": "CKV_AWS_378",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "e161f3cde1085dfff33492e352f8fb49308352a1efa2670a4ce138cf3c312c3c",
+      "is_security": true,
+      "rule_id": "javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "e1a692b51f0f5d2c343e740614c09be3762ac6006edd2f9799a67476b5be19e8",
+      "is_security": true,
+      "rule_id": "NSWG-ECO-17",
+      "scanner": "trivy-image",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "e1d7bb6bde558fc35acaf8374d3a7d18b1af281a4f12f8000c5d99d4587b1992",
+      "is_security": true,
+      "rule_id": "CVE-2026-121758",
+      "scanner": "trivy-image",
+      "severity": "UNKNOWN"
+    },
+    {
+      "count": 1,
+      "id": "e20d76494caa56eb84a1937c4b77305591fddafacab1b59877ad2ea41bcbc789",
+      "is_security": true,
+      "rule_id": "CVE-2026-3449",
+      "scanner": "trivy-image",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "e20e03466d36dd02cc0b41f50893ff72aa37ee8a238b4a0a54952b1c5cf32c2d",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "e2116b584423158e24c1081dbfec277ea5ddaa0c07ab475cbe36c2c9277e886f",
+      "is_security": true,
+      "rule_id": "CVE-2026-71851",
+      "scanner": "trivy-image",
+      "severity": "CRITICAL"
+    },
+    {
+      "count": 1,
+      "id": "e2273ac7dcd2c714ed5bc6d052ba69ce23c77018bf40e980c3e5c91ec4980e3a",
+      "is_security": true,
+      "rule_id": "CVE-2026-115455",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "e23cdcbe51b55575a6186ffa5844953ff17d89e425690861e4f190a452861ee8",
+      "is_security": true,
+      "rule_id": "CVE-2022-23541",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "e246b3dc5904ba04a857c6848e9e67c7f03afab50ea4be252145010f5b050b6c",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "e2667e4b31a556207bf1c8058fd54dc5b9403b9e0f91de9f2e2f3bb1d133a5b3",
+      "is_security": true,
+      "rule_id": "CKV_AWS_2",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "e2dec3b6490c9a708f247640c4407e4335ffd55cdbf0e6e63600fff914e8343c",
+      "is_security": true,
+      "rule_id": "DL3059",
+      "scanner": "hadolint",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "e31e45ac7b6bf602c84d3a61ebbdca78a7790b44032dc8631937de68ef478a14",
+      "is_security": true,
+      "rule_id": "3-1",
+      "scanner": "zap",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "e3c2df6d7a0c5450ab65a8175025c12729bfce8c17134bd4aae940c87a09dc6a",
+      "is_security": true,
+      "rule_id": "CVE-2026-71851",
+      "scanner": "trivy-fs",
+      "severity": "CRITICAL"
+    },
+    {
+      "count": 1,
+      "id": "e450f2ecd51fcd241e64c33b591552b0013e28a77a48ab9bd3c228b0f8bb4730",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "e529d53a3abe350168addffcd519744a02872d9ed122d51e4ad9c0286e4e60a8",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.database.nosql_find_injection.node_nosqli_injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "e56aa493ca4c05b749c73eb6c20145a59a4c4dee8d131108cce1366dd04d0f25",
+      "is_security": true,
+      "rule_id": "CKV_AWS_23",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "e5724a8a0fdd4ed861ced0f04a2e8b108f963d0a25d56aa91888268f3490881e",
+      "is_security": true,
+      "rule_id": "CKV_AWS_378",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "e5c72e80b6ea4043a74b43b0a75499c490297ca531f316f172728403d5a17948",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "e643ebf00e19682d36665741ec2bb2be9ec9a44318c645a5b631b8a77b19eaa4",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "e6c692f6efee789201ec16d7bf0f8f17aa9eb5fcc891fb26e63553d0eb21b001",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "e80eaed5ea7c3d17c04b86f08bf7907317c1a03da7453cad6221075e6984690d",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "e896e27c4841829081e1acb8342bfd1f755e0c04791f78fcd88e66ff71f87057",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "e93623871df76449e0713417b1ff859a49f3e7c7c00501e4d0988f67fd125095",
+      "is_security": true,
+      "rule_id": "CVE-2026-31808",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "e9382e75be9aa4e82a38661bcb95f1d40dab06d67970ac2516c14753d76ff877",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "e9af573c9dbed0b82eeb2c39d12eb2d019d05f94f1dbc94a58dcfc5d2a2a4080",
+      "is_security": true,
+      "rule_id": "10038-1",
+      "scanner": "zap",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "e9e24edfb31ac307f0859feb6d833371cb04ae9764b3824c51900a942354014f",
+      "is_security": false,
+      "rule_id": "solidity.performance.init-variables-with-default-value.init-variables-with-default-value",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "e9e40201f52069ba245120f5829750089397841e90e3e374d6fe431d7f4ab337",
+      "is_security": true,
+      "rule_id": "GHSA-5mrr-rgp6-x4gr",
+      "scanner": "trivy-fs",
+      "severity": "CRITICAL"
+    },
+    {
+      "count": 1,
+      "id": "ea22056d5db380a26605e2eb253ff1156437cda2dec4f1eafda9152e59d8a555",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "ea4187c365d44a02b31cdfdc972ae745b00fac78c22864360f0d2d04458c06e7",
+      "is_security": true,
+      "rule_id": "CVE-2017-16016",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "ea7561317c19e51e791ec80a066c52a0e03c1e34a78687673149af8a4d6b2ff5",
+      "is_security": true,
+      "rule_id": "CVE-2017-18214",
+      "scanner": "trivy-fs",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "eac69f83cc1b36f3ff0d997c1b24e08930ad602eea412dbebf4af23edc8d7c7b",
+      "is_security": true,
+      "rule_id": "CVE-2022-23540",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "eac6a9723a94931af2212eb198f97cb9416a260590aaa4fa9e92ae72c878ba89",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.generic.hardcoded_secrets.node_username",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "ead8bbafe2853397b2e9286683a9a7850a5fb39892014392d221c956453e8869",
+      "is_security": true,
+      "rule_id": "CKV_AWS_382",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "eb6e4c73449c7ea2a6e52c6e3599be78a7683a730a20875accd362dddef138e9",
+      "is_security": true,
+      "rule_id": "CVE-2026-115456",
+      "scanner": "trivy-image",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "ec7f9d3bc34dbd87b8bf676c4dd2ff05172c4ea9b5b15d6317e8cdf9262caa0c",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "ed2460ce953ccb8d558fc4e7329cfeb787319df4c7307d34f389e08e910d65ba",
+      "is_security": true,
+      "rule_id": "terraform.aws.security.insecure-load-balancer-tls-version.insecure-load-balancer-tls-version",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "ed877a250b11663f846052d0cef19746c269e03d7bced9a8946f81aa9e165e90",
+      "is_security": true,
+      "rule_id": "CKV2_AWS_5",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "edb8f929fdadee94f81833e2517ece0b84e61ed6d4ad6a6c7f2e005c9b8f852e",
+      "is_security": true,
+      "rule_id": "terraform.aws.security.insecure-load-balancer-tls-version.insecure-load-balancer-tls-version",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "edd5458513b20c75aa66fc8162e73d275665c6bd7e3bad9abd3dd5969879bb26",
+      "is_security": false,
+      "rule_id": "ajinabraham.njsscan.good.good_helmet_checks.helmet_header_nosniff",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "ee77818ebb59acd51d8e3865ba6f933622f111d4d2195874102d55352949e19a",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "ee8a5811d5868ced38a731917a48d2f6a8e38a1acbececd6eacf8d66a5c871d4",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.database.nosql_injection.node_nosqli_js_injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "ef9e4dd454fb36eb15c03644882b588e33c63a312f06148c2cef17fe854814b3",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "f0c96fd6a38e692da58eee69e13b50a0ed4daa1bdf789e55407a8a704e03fa53",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "f0d23683e7cc011ce5237ab8176fcac5060cd22da8fe1700f7b7453d557e046d",
+      "is_security": true,
+      "rule_id": "2",
+      "scanner": "zap",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "f21189fc5319ab4978db4d23c31aef7984b63a9cae97e91b7df8adf39c2bd162",
+      "is_security": true,
+      "rule_id": "CVE-2026-125709",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "f25dca3b32986c7b95d067e7dd2bb990000db44c28fe364cc8c5386e0d04a3fa",
+      "is_security": true,
+      "rule_id": "CVE-2026-59875",
+      "scanner": "trivy-fs",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "f316a27db7229ec9ba4e418fd98b63ef457ce88bdf29fd05664e55a833176e1e",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "f3fa82228b4b8696c61433bdae0bc8d689b49dd1834169c79374d2613a84684a",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "f40f23d2cd8f371dc6adf010d7263f2705a115e0b2747dd2ffa3c6331b4a9a10",
+      "is_security": true,
+      "rule_id": "CVE-2022-23539",
+      "scanner": "trivy-image",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "f43c0505aaba4f31a9d09c47f2661d31bb715f650ebdfa92c944c963e1f3ea12",
+      "is_security": true,
+      "rule_id": "CVE-2026-41907",
+      "scanner": "trivy-fs",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "f4f307390080cef21fbb8fcedaae2d5b9fa1181733cadb2e6b033e7be1e4c259",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "f57a3207907acc6680fd9708248c0e00d87cbe980971a83b67f9b517a77f582e",
+      "is_security": true,
+      "rule_id": "CKV_AWS_382",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "f67e8dc23f362d489ccaf66d04a5db53f128c74a2cba9beaa7705cf31c23b9ce",
+      "is_security": true,
+      "rule_id": "DL3059",
+      "scanner": "hadolint",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "f6af00b713e30ae72fd27dfbf86500fc8e4d0614518450ecac90d77926c78ab7",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "f86e03ec3e66889d7df9d1f18a901ad926074a41a72e2e4f15fc5e540f49d93b",
+      "is_security": true,
+      "rule_id": "CVE-2026-26960",
+      "scanner": "trivy-fs",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "f8d2a8264a68168d883978346bdf859bcfef309a2a3f1b4bb9a39c69d32d2dab",
+      "is_security": true,
+      "rule_id": "CVE-2026-31802",
+      "scanner": "trivy-image",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "f8d3efb369372091144a318b5a137b5d4bdea98cf8acae28b73bda2af0a15964",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.database.nosql_find_injection.node_nosqli_injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "f8e487a0c7f76a7764fde54d85568a1567dd9cfa5dff675f2dd7b9f6b5025cb0",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "f911aa0c9c9ea0dbd83a7a887ae6405d0c239c439ed84ec6215bdff86a2950c2",
+      "is_security": true,
+      "rule_id": "CKV_AWS_382",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "f933c9c704c62800a302560df0b693a10bea9db9a589abe193d7bab898ef1a15",
+      "is_security": true,
+      "rule_id": "js/sensitive-get-query",
+      "scanner": "codeql-javascript",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "f945ca33465c4f70d51b72f39d2625c908f63a8b1de454102c9b406505ca1028",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "f94dacff568873ec1d359ab65eca3e4c7c8b747c0689599a64e94865e0eeb754",
+      "is_security": true,
+      "rule_id": "CVE-2022-23540",
+      "scanner": "trivy-image",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "f9bd707b9c9aee0b136e8beb02d0854dd634545a09ebd0b81a2b35c53be9f41f",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.database.nosql_find_injection.node_nosqli_injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "f9e4e473b66df1ee938f22c2a96580130ed456c9e6626adfa25675925f4c440e",
+      "is_security": true,
+      "rule_id": "CKV_AWS_130",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "f9feae9846206190b78820ad13a21ae366988694c42dafbca2513900874151b3",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.database.nosql_find_injection.node_nosqli_injection",
+      "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "fa0d96c394d947b2f5680510619ffc9b096473b9bd1c0b200d9e3f3f650cfe46",
+      "is_security": false,
+      "rule_id": "solidity.performance.use-custom-error-not-require.use-custom-error-not-require",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "fa20df113eb53ce29dfc53b83946e33b6676a54c7e2594397f532f0945f58646",
+      "is_security": true,
+      "rule_id": "js/user-controlled-bypass",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "fa44306a17620e130c456ccd72bcfec51830c922ed40298cd8c9a278b0d5da8e",
+      "is_security": true,
+      "rule_id": "js/missing-rate-limiting",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "fa6e49a8cca93d0aa228fd0ba3af70e3f3b51b6f515e6aea3083c5cc8e197d6f",
+      "is_security": true,
+      "rule_id": "CVE-2018-3721",
+      "scanner": "trivy-image",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "fa7024c956e51a7f3320f1f22a22061de32558f3998100d4f258ba074d9021de",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "fa770946191c2a749081211e2a89673f0f269c437f63b7923b941920bf6b4677",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.crypto.crypto_node.node_insecure_random_generator",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "fa81f65d5c36fb65e578d43194db91b98cf0d6058b58bd14da46b81e812f996e",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "fadfe15f5ec0d261718058677dd4a615c0ceee4561191a2f8224a584854f4a3f",
+      "is_security": true,
+      "rule_id": "CVE-2026-29786",
+      "scanner": "trivy-fs",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "fb572e39796ae1fcf512c3f1526f93e6f31549d3ab721bc290e4372f9077b71f",
+      "is_security": false,
+      "rule_id": "solidity.performance.non-payable-constructor.non-payable-constructor",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "fb603a70a52e6714a5d2a53dbabf5f201d91904a8760fb3dc0b6a5adc82e69e2",
+      "is_security": true,
+      "rule_id": "90004-3",
+      "scanner": "zap",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "fb6d3e93df4df7b6e660f65aabd907966954b14d701e193a65c5d39ac39d2198",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "fbca9f952e479e05af4d222fb8087608100ae0468f3579c8897ad3526a8155ff",
+      "is_security": true,
+      "rule_id": "CKV2_AWS_20",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "fbe7173bde73cbc4a0ccd1f7f5c54080804705447db9db7c7ce2bec07efe3bb2",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "fbf1c3e913b93bc0e6edce6d0f961e0274301eec9e85c685c95ce9a8fd1eaa11",
+      "is_security": true,
+      "rule_id": "NSWG-ECO-17",
+      "scanner": "trivy-fs",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "fc075105738cd81649a081fc0a5a5852fb28fcad39a9c3db819f07d31c3a4d34",
+      "is_security": true,
+      "rule_id": "10098",
+      "scanner": "zap",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "fc5cf065aaaaa82a2dc19a127367c0ba3973643fa2cc6cf7e4ccb9f179df90f0",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.generic.hardcoded_secrets.node_username",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "fc5db0e74432ee5d5f498a563ff2b1c006862660f690aad36adc84be417788c8",
+      "is_security": true,
+      "rule_id": "CVE-2026-59874",
+      "scanner": "trivy-image",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "fc763701b4fddeac1c73d2acf2da1405a6acca1109eccad57b950ddc192e151f",
+      "is_security": true,
+      "rule_id": "js/sensitive-get-query",
+      "scanner": "codeql-javascript",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "fcdecc30eb93e5526e3fbfce8f22691bec5e13d5aa004bf56d3266f26c7f315a",
+      "is_security": true,
+      "rule_id": "CKV_AWS_2",
+      "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "fceeefca671da6c9faf20d60faeb35606d64c8876a57c944b18a62b03c30e852",
+      "is_security": false,
+      "rule_id": "solidity.performance.init-variables-with-default-value.init-variables-with-default-value",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "fcfc5e861efe25cea62fb36827c7721ad17c39f843501f9245c88f3197bef150",
+      "is_security": true,
+      "rule_id": "jwt",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "fd3bcfab4e42bda843b575e68e9998e7b584f3c493b0f6f6fb3fd4cc431c9e97",
+      "is_security": true,
+      "rule_id": "ajinabraham.njsscan.generic.hardcoded_secrets.node_username",
+      "scanner": "semgrep",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "fdc1fba74e94851ffc195895e607be4631598117426750444c441ca4b703e3c3",
+      "is_security": true,
+      "rule_id": "CVE-2026-23950",
+      "scanner": "trivy-fs",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "fec03fb81aebef50e6cd868b244a814adfa7cf911a473cf02a66a6f268a57236",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "fec09fd629c11ca337bdcc3ed2a52fbb8b7f32da55f140aafac8c27cab192490",
+      "is_security": true,
+      "rule_id": "CVE-2019-1010023",
+      "scanner": "trivy-image",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "ff00673e1704e2bd632bcfe4d4a0b6759f64c2a53d6b7905b1ed8efbe59cfe4a",
+      "is_security": true,
+      "rule_id": "generic-api-key",
+      "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "ff5d2dc4dda75bed6004ee7e290569fb08f17946b413f43c348bf1b693f064b7",
+      "is_security": false,
+      "rule_id": "solidity.best-practice.use-ownable2step.use-ownable2step",
+      "scanner": "semgrep",
+      "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "ff5ddd94ce46aecdcd7903126d51e0463186eea98a7e90c0941f126cb6c66ddd",
+      "is_security": true,
+      "rule_id": "CVE-2026-113661",
+      "scanner": "trivy-fs",
+      "severity": "MEDIUM"
+    }
+  ],
+  "reports": [
+    "checkov",
+    "codeql-actions",
+    "codeql-javascript",
+    "codeql-python",
+    "gitleaks",
+    "hadolint",
+    "semgrep",
+    "shellcheck",
+    "trivy-fs",
+    "trivy-image",
+    "zap"
+  ],
+  "schema_version": 1,
+  "source": {
+    "commit_sha": "8885faa3c27bab55e76c690e9c37e795de5157ab",
+    "head_sha": "c6afc019f351b743e8842930ae6c6fef13a92396",
+    "pull_request": 15,
+    "run_id": "46356883420"
+  },
+  "summary": {
+    "duplicate_findings": 13,
+    "total_findings": 793,
+    "unique_findings": 780
+  }
+}

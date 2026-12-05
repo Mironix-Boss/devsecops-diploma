@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "name": "DevSecOps Diploma Security Policy",
+  "mode": "baseline",
+  "fail_closed": true,
+  "baseline_exceptions": {
+    "enabled": true,
+    "scope": "educational-environment-only",
+    "reason": "OWASP Juice Shop is intentionally vulnerable",
+    "expires_on": "2026-12-09"
+  },
+  "block_new_unknown_severity": true,
+  "block_severity_escalation": true,
+  "block_count_increase": true,
+  "scanners": {
+    "gitleaks": {
+      "block_all_new": true
+    },
+    "semgrep": {
+      "security_only": true,
+      "block_severities": ["CRITICAL", "HIGH"]
+    },
+    "codeql-javascript": {
+      "security_only": true,
+      "block_severities": ["CRITICAL", "HIGH"]
+    },
+    "codeql-actions": {
+      "security_only": true,
+      "block_severities": ["CRITICAL", "HIGH"]
+    },
+    "codeql-python": {
+      "security_only": true,
+      "block_severities": ["CRITICAL", "HIGH"]
+    },
+    "checkov": {
+      "block_severities": ["CRITICAL", "HIGH"]
+    },
+    "hadolint": {
+      "block_severities": ["CRITICAL", "HIGH"]
+    },
+    "trivy-fs": {
+      "block_severities": ["CRITICAL", "HIGH"]
+    },
+    "trivy-image": {
+      "block_severities": ["CRITICAL", "HIGH"]
+    },
+    "zap": {
+      "block_severities": ["CRITICAL", "HIGH"]
+    },
+    "shellcheck": {
+      "block_severities": ["CRITICAL", "HIGH"]
+    }
+  }
+}

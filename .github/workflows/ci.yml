@@ -108,7 +108,41 @@ jobs:
           ./gitleaks version
 
       - name: Scan full git history
-        run: ./gitleaks git . --report-format sarif --report-path gitleaks.sarif --redact --exit-code 0 --no-banner
+        run: |
+          git rev-parse --verify HEAD
+          rm -f gitleaks.sarif gitleaks.log
+
+          status=0
+          ./gitleaks git . \
+            --report-format sarif \
+            --report-path gitleaks.sarif \
+            --redact \
+            --exit-code 10 \
+            --no-banner \
+            --no-color > gitleaks.log 2>&1 || status=$?
+
+          cat gitleaks.log
+
+          if [ "$status" -ne 0 ] && [ "$status" -ne 10 ]; then
+            echo "ERROR: Gitleaks failed with exit code $status"
+            exit 2
+          fi
+
+          if grep -Eq '(^|[[:space:]])(ERR|FTL)([[:space:]]|$)' gitleaks.log; then
+            echo "ERROR: Gitleaks reported an internal error"
+            exit 2
+          fi
+
+          if ! grep -Eq '[1-9][0-9]* commits scanned' gitleaks.log; then
+            echo "ERROR: No successful commit scan confirmed"
+            exit 2
+          fi
+
+          test -s gitleaks.sarif
+          python3 -m json.tool gitleaks.sarif > /dev/null
+
+          echo "Gitleaks completed with exit code $status"
+
 
       - name: Upload to GitHub Code Scanning
         if: always()
@@ -124,11 +158,12 @@ jobs:
           name: gitleaks-report
           path: gitleaks.sarif
           retention-days: 14
+          if-no-files-found: error
 
   sast-semgrep:
     name: SAST (Semgrep)
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 30
     permissions:
       contents: read
       security-events: write
@@ -142,17 +177,30 @@ jobs:
       - name: Install Semgrep
         run: pipx install "semgrep==${SEMGREP_VERSION}"
 
+      - name: Verify vendored Three.js integrity
+        run: |
+          echo "bedef136bc693b8db072a75691de1970e326d00a54eea514b3605c1e1018afc5  frontend/src/assets/private/three.js" | sha256sum --check
+
       - name: Run Semgrep
-        run: >
-          semgrep scan
-          --config p/javascript
-          --config p/typescript
-          --config p/nodejsscan
-          --config p/owasp-top-ten
-          --config p/smart-contracts
-          --config p/python
-          --metrics=off
-          --sarif --output semgrep.sarif
+        run: |
+          status=0
+          semgrep scan \
+            --config p/javascript \
+            --config p/typescript \
+            --config p/nodejsscan \
+            --config p/owasp-top-ten \
+            --config p/smart-contracts \
+            --config p/python \
+            --metrics=off \
+            --strict \
+            --timeout 30 \
+            --exclude frontend/src/assets/private/three.js \
+            --sarif --output semgrep.sarif || status=$?
+
+          python3.12 -B scripts/check_semgrep_diagnostics.py \
+            --report semgrep.sarif \
+            --policy security/semgrep-diagnostics.json \
+            --exit-code "$status"
 
       - name: Upload to GitHub Code Scanning
         if: always()
@@ -340,6 +388,7 @@ jobs:
           name: sbom-cyclonedx
           path: sbom.cdx.json
           retention-days: 30
+          if-no-files-found: error
 
   image-scan:
     name: Image scan (Trivy)
@@ -398,7 +447,7 @@ jobs:
 
   deploy:
     name: Deploy to production
-    needs: [build, image-scan]
+    needs: [build, image-scan, security-gateway]
     if: github.event_name == 'push' && github.ref == 'refs/heads/master'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
@@ -477,6 +526,7 @@ jobs:
           name: dast-baseline
           path: zap/
           retention-days: 30
+          if-no-files-found: error
 
       - name: Stop application
         if: always()
@@ -496,8 +546,26 @@ jobs:
       - name: ShellCheck
         run: |
           shellcheck --version
-          git ls-files -z '*.sh' .githooks/ | xargs -0 shellcheck -S warning -f gcc || true
-          git ls-files -z '*.sh' .githooks/ | xargs -0 shellcheck -S warning -f json > shellcheck.json || true
+
+          git ls-files -z '*.sh' .githooks/ > shell-files.list
+          mapfile -d '' -t files < shell-files.list
+          rm -f shell-files.list
+
+          if [ "${#files[@]}" -eq 0 ]; then
+            echo "ERROR: No shell scripts found"
+            exit 2
+          fi
+
+          status=0
+          shellcheck -S warning -f json -- "${files[@]}" > shellcheck.json || status=$?
+
+          if [ "$status" -gt 1 ]; then
+            echo "ERROR: ShellCheck failed with exit code $status"
+            exit "$status"
+          fi
+
+          python3 -m json.tool shellcheck.json
+          echo "ShellCheck completed with exit code $status"
 
       - name: Save ShellCheck report
         if: always()
@@ -507,3 +575,95 @@ jobs:
           path: shellcheck.json
           retention-days: 30
           if-no-files-found: error
+
+  security-gateway:
+    name: Security Gateway
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    if: always()
+    needs:
+      - test
+      - build
+      - secrets
+      - sast-semgrep
+      - sast-codeql
+      - config-scan
+      - sca
+      - image-scan
+      - dast-baseline
+      - shell-lint
+    permissions:
+      contents: read
+    steps:
+      - name: Verify upstream jobs
+        env:
+          NEEDS_JSON: ${{ toJSON(needs) }}
+        run: |
+          python3 - <<'PYTHON'
+          import json
+          import os
+          import sys
+
+          jobs = json.loads(os.environ["NEEDS_JSON"])
+          failed = []
+
+          for name, job in sorted(jobs.items()):
+              result = job["result"]
+              print(f"{name}: {result}")
+              if result != "success":
+                  failed.append(name)
+
+          if failed:
+              print("ERROR: Unsuccessful upstream jobs:", ", ".join(failed))
+              sys.exit(1)
+
+          print("All upstream jobs completed successfully")
+          PYTHON
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Verify Python version
+        run: python3.12 --version
+
+      - name: Prepare Gateway directory
+        run: |
+          gateway_dir=$(mktemp -d "$RUNNER_TEMP/gateway.XXXXXXXX")
+          echo "GATEWAY_DIR=$gateway_dir" >> "$GITHUB_ENV"
+
+      - name: Download security reports
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: '*-report*'
+          path: ${{ env.GATEWAY_DIR }}/reports
+          merge-multiple: false
+
+      - name: Download DAST baseline report
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: dast-baseline
+          path: ${{ env.GATEWAY_DIR }}/reports/dast-baseline
+
+      - name: Verify downloaded reports
+        run: find "$GATEWAY_DIR/reports" -type f | sort
+
+      - name: Test Security Gateway
+        run: python3.12 -B -m unittest discover -s security -p "test_*.py" -v
+
+      - name: Evaluate Security Policy
+        run: |
+          python3.12 -B scripts/security_gateway.py check \
+            --reports-dir "$GATEWAY_DIR/reports" \
+            --baseline security/baseline.json \
+            --policy security/policy.json \
+            --output "$GATEWAY_DIR/gateway-result.json"
+
+      - name: Save Security Gateway decision
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: security-gateway-result
+          path: ${{ env.GATEWAY_DIR }}/gateway-result.json
+          retention-days: 30
+          if-no-files-found: warn
