@@ -222,6 +222,9 @@ jobs:
     name: SAST (CodeQL ${{ matrix.language }})
     runs-on: ubuntu-24.04
     timeout-minutes: 30
+    env:
+      CODEQL_ACTION_DIFF_INFORMED_QUERIES: "false"
+      CODEQL_ACTION_OVERLAY_ANALYSIS: "false"
     permissions:
       contents: read
       security-events: write
