@@ -177,6 +177,10 @@ jobs:
       - name: Install Semgrep
         run: pipx install "semgrep==${SEMGREP_VERSION}"
 
+      - name: Verify vendored Three.js integrity
+        run: |
+          echo "bedef136bc693b8db072a75691de1970e326d00a54eea514b3605c1e1018afc5  frontend/src/assets/private/three.js" | sha256sum --check
+
       - name: Run Semgrep
         run: |
           status=0
@@ -190,6 +194,7 @@ jobs:
             --metrics=off \
             --strict \
             --timeout 30 \
+            --exclude frontend/src/assets/private/three.js \
             --sarif --output semgrep.sarif || status=$?
 
           python3.12 -B scripts/check_semgrep_diagnostics.py \
