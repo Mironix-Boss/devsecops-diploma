@@ -18,6 +18,14 @@
     },
     {
       "count": 1,
+      "id": "004221d848d46680643b1f4a37732316d369e67c4a2df2defd9ba05fe505ec1b",
+      "is_security": true,
+      "rule_id": "js/insecure-randomness",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
       "id": "007c92e14b7e02a35c9668b40ecc40ee6727dc60f7caaa8fdf523fb5d5b34494",
       "is_security": true,
       "rule_id": "CVE-2021-23771",
@@ -39,6 +47,14 @@
       "rule_id": "CKV_AWS_184",
       "scanner": "checkov",
       "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "012ec9a64f84bd6de62c58ce0e981c12ac9734bf9a4d169ae35b9713b5b8687b",
+      "is_security": true,
+      "rule_id": "js/type-confusion-through-parameter-tampering",
+      "scanner": "codeql-javascript",
+      "severity": "CRITICAL"
     },
     {
       "count": 1,
@@ -218,6 +234,14 @@
     },
     {
       "count": 1,
+      "id": "0759c6edb0420897850e096206b5ce1be8d0a7071e36bc9b25a9c7c75f9b8129",
+      "is_security": true,
+      "rule_id": "js/stack-trace-exposure",
+      "scanner": "codeql-javascript",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
       "id": "082ef8013dae735347687b772cebbc758f293c372196a1f7b8e86c71affd4e63",
       "is_security": false,
       "rule_id": "solidity.performance.use-short-revert-string.use-short-revert-string",
@@ -247,6 +271,14 @@
       "rule_id": "CVE-2026-35190",
       "scanner": "trivy-image",
       "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "09948f7350b3031da2fe50dbe90acb17b0c2ac5518268db50a5145f8a063fdc4",
+      "is_security": true,
+      "rule_id": "js/path-injection",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
     },
     {
       "count": 1,
@@ -626,6 +658,14 @@
     },
     {
       "count": 1,
+      "id": "1b9d69bc01c939ff6591a56210b66d25bc73cd10853aa59cb9cc9bfc03339012",
+      "is_security": true,
+      "rule_id": "js/code-injection",
+      "scanner": "codeql-javascript",
+      "severity": "CRITICAL"
+    },
+    {
+      "count": 1,
       "id": "1c3b7f2dee8c1335407a7c1a5f684fe549ff84151afcbcaf3c03752733f1e27c",
       "is_security": true,
       "rule_id": "CKV_AWS_2",
@@ -663,6 +703,14 @@
       "rule_id": "CKV_AWS_378",
       "scanner": "checkov",
       "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "1e601347cf9e07fc887466d7604f39ed2d42da5e54bcf5d45f325e909f00cf17",
+      "is_security": true,
+      "rule_id": "js/stack-trace-exposure",
+      "scanner": "codeql-javascript",
+      "severity": "MEDIUM"
     },
     {
       "count": 1,
@@ -834,6 +882,14 @@
     },
     {
       "count": 1,
+      "id": "23ed50cc865f29647b973ddc59df05c15dbbfa8a560f3c2647e79ab91482dd88",
+      "is_security": true,
+      "rule_id": "js/remote-property-injection",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
       "id": "2429fa6edfeda2bf2441e7e2d219c76cdf49ed6c38b15558620e2bd6ac7c0394",
       "is_security": true,
       "rule_id": "10098",
@@ -854,6 +910,14 @@
       "is_security": true,
       "rule_id": "CKV_AWS_184",
       "scanner": "checkov",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "2509179b068969fa9286fd4ad362ceb6a4458ca4faa4010a6be4c50aa6bafc57",
+      "is_security": true,
+      "rule_id": "js/sql-injection",
+      "scanner": "codeql-javascript",
       "severity": "HIGH"
     },
     {
@@ -1218,6 +1282,14 @@
     },
     {
       "count": 1,
+      "id": "326b56049cfcbd1b0b404b7edde2a0638425efcf0d92e2538091a5a03abf24a0",
+      "is_security": true,
+      "rule_id": "js/path-injection",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
       "id": "32d50c357d7681d84aa8decce42aff31a98d8c9d7d52bab44cba03697a3ae40b",
       "is_security": true,
       "rule_id": "CKV2_AWS_12",
@@ -1447,6 +1519,14 @@
       "rule_id": "CVE-2025-57349",
       "scanner": "trivy-image",
       "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "3c2049fc265397ebc4f70c70ea5bd54fdd8354b1ea110d5cc8f8d6587707b35e",
+      "is_security": true,
+      "rule_id": "js/template-object-injection",
+      "scanner": "codeql-javascript",
+      "severity": "CRITICAL"
     },
     {
       "count": 1,
@@ -1710,6 +1790,14 @@
       "is_security": true,
       "rule_id": "CVE-2018-16487",
       "scanner": "trivy-image",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "474e10e63a619f11b40aa180cfff8963d2533034ae23c8b47904d23613b1a0ec",
+      "is_security": true,
+      "rule_id": "js/remote-property-injection",
+      "scanner": "codeql-javascript",
       "severity": "HIGH"
     },
     {
@@ -2082,6 +2170,14 @@
     },
     {
       "count": 1,
+      "id": "539c417650e94916bc133d9bae8d0b42afb2f4ba2dc237954884e13c813fe14a",
+      "is_security": true,
+      "rule_id": "js/sql-injection",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
       "id": "53bbc1e45f074387c13b804ef5e990687674d169801c08d82c85aad4f8b52ebd",
       "is_security": true,
       "rule_id": "ajinabraham.njsscan.database.nosql_find_injection.node_nosqli_injection",
@@ -2094,6 +2190,14 @@
       "is_security": true,
       "rule_id": "ajinabraham.njsscan.database.nosql_find_injection.node_nosqli_injection",
       "scanner": "semgrep",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "547e08e4c4deff048396a3981b7c09147a700fabee573792320433847923c0a3",
+      "is_security": true,
+      "rule_id": "js/remote-property-injection",
+      "scanner": "codeql-javascript",
       "severity": "HIGH"
     },
     {
@@ -2127,6 +2231,14 @@
       "rule_id": "CVE-2026-121482",
       "scanner": "trivy-image",
       "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "559eef1a090659b657feca66722a91d20eff4f09d66f069bda7687f3ec63c287",
+      "is_security": true,
+      "rule_id": "js/request-forgery",
+      "scanner": "codeql-javascript",
+      "severity": "CRITICAL"
     },
     {
       "count": 1,
@@ -2442,6 +2554,14 @@
     },
     {
       "count": 1,
+      "id": "606b369c99e727153f7375b8eafe4ae6cf46450714259e6b26fbbf0f10476f6f",
+      "is_security": true,
+      "rule_id": "js/code-injection",
+      "scanner": "codeql-javascript",
+      "severity": "CRITICAL"
+    },
+    {
+      "count": 1,
       "id": "607e3621b0a7b775398c57f64c94ede650a7a8626a31d788524fd8d3d6843c81",
       "is_security": true,
       "rule_id": "js/missing-rate-limiting",
@@ -2727,6 +2847,14 @@
       "rule_id": "CVE-2026-84786",
       "scanner": "trivy-image",
       "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "6b35aa2cc67f1383780a3ea28912f18395934efb6324c2f31440c4df61a5fce6",
+      "is_security": true,
+      "rule_id": "js/type-confusion-through-parameter-tampering",
+      "scanner": "codeql-javascript",
+      "severity": "CRITICAL"
     },
     {
       "count": 1,
@@ -3146,10 +3274,26 @@
     },
     {
       "count": 1,
+      "id": "7d0c46902ae2757f1cae001cb20932bcd2947efca4886b82b0ecabb9ca08e3b1",
+      "is_security": true,
+      "rule_id": "js/polynomial-redos",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
       "id": "7e5b06d60611e74db5bf86a87d7314e9cb440f507536b2c5d2b99c6337ec5c31",
       "is_security": true,
       "rule_id": "generic-api-key",
       "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "7e789942d44bf54c950de5174f4bfc93a72905a8be6a041a6b0b68958fb9ce48",
+      "is_security": true,
+      "rule_id": "js/path-injection",
+      "scanner": "codeql-javascript",
       "severity": "HIGH"
     },
     {
@@ -3215,6 +3359,14 @@
       "rule_id": "CKV_AWS_260",
       "scanner": "checkov",
       "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "7fb1da51b70e3816061542acda2654c4d7b7c1a18a85e36d1b6d8aeafab67693",
+      "is_security": true,
+      "rule_id": "js/template-object-injection",
+      "scanner": "codeql-javascript",
+      "severity": "CRITICAL"
     },
     {
       "count": 1,
@@ -3490,6 +3642,14 @@
     },
     {
       "count": 1,
+      "id": "8a2278aa275a63c686c952496ca684aaa73d7da5b12ee3c62bf1943fda5c7fdb",
+      "is_security": true,
+      "rule_id": "js/log-injection",
+      "scanner": "codeql-javascript",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
       "id": "8a895635b2292d8d3aa87f6693f9d5dc8f6c99114e7a9ad26ab508be332a28b8",
       "is_security": true,
       "rule_id": "CVE-2026-95690",
@@ -3615,6 +3775,14 @@
       "rule_id": "10038-1",
       "scanner": "zap",
       "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "9097cecc2297f6cf5382b269968462acbad562b7ac3831c3c988e539d85379fc",
+      "is_security": true,
+      "rule_id": "js/sql-injection",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
     },
     {
       "count": 1,
@@ -3810,6 +3978,14 @@
     },
     {
       "count": 1,
+      "id": "9afc9f3a1e9d5718554386c6ebcc27195e57f98f139fcd10bb1f53192efcc04d",
+      "is_security": true,
+      "rule_id": "js/path-injection",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
       "id": "9b10ffe66bb5ee4ac6fcef3df4550801577498c680b58eada2c7493d068408db",
       "is_security": true,
       "rule_id": "CKV_AWS_394",
@@ -3890,6 +4066,14 @@
     },
     {
       "count": 1,
+      "id": "9ced6388fefe5ea7501314b4489b336b5195e6bdbf3b76c0d08b2b4f73129bb4",
+      "is_security": true,
+      "rule_id": "js/stack-trace-exposure",
+      "scanner": "codeql-javascript",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
       "id": "9cfe3b9f672faaf30f8fb9429dc0be281538ba358db1c8a30c9ff0b119567291",
       "is_security": true,
       "rule_id": "private-key",
@@ -3927,6 +4111,14 @@
       "rule_id": "ajinabraham.njsscan.crypto.crypto_node.node_md5",
       "scanner": "semgrep",
       "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "9e9c31437f5fe1580aebbb2731c6284d85a84ceb7d9dfcbce219ae85f22f119d",
+      "is_security": true,
+      "rule_id": "js/path-injection",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
     },
     {
       "count": 1,
@@ -4114,6 +4306,14 @@
     },
     {
       "count": 1,
+      "id": "a693a716601d55a3a583dabb2deede5d1edc2a149dc4219611dcd0ba7caf1233",
+      "is_security": true,
+      "rule_id": "js/stack-trace-exposure",
+      "scanner": "codeql-javascript",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
       "id": "a6ad3fcba7cbbd72188877663b7ff8872fe6b5870c93e65e8d58e4d75297917f",
       "is_security": true,
       "rule_id": "CVE-2025-14505",
@@ -4183,6 +4383,14 @@
       "rule_id": "generic-api-key",
       "scanner": "gitleaks",
       "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "aa46c2ee5d2faae08465293bc9c6bc5b94b2e2437d9eb38f97fe9b1be66eb8cd",
+      "is_security": true,
+      "rule_id": "js/http-to-file-access",
+      "scanner": "codeql-javascript",
+      "severity": "MEDIUM"
     },
     {
       "count": 1,
@@ -4266,6 +4474,14 @@
     },
     {
       "count": 1,
+      "id": "ade449ece6592b2bca8791e6b58a20e9ff294529dedbef5485e62b17e1ddaab9",
+      "is_security": true,
+      "rule_id": "js/stack-trace-exposure",
+      "scanner": "codeql-javascript",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
       "id": "ae9908349877437585d36004dd91a76e18b89291931a3358fc0985e6f0298eaf",
       "is_security": true,
       "rule_id": "CVE-2022-23541",
@@ -4310,6 +4526,14 @@
       "is_security": true,
       "rule_id": "CVE-2025-65945",
       "scanner": "trivy-fs",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "b02c6ce094dca30aa80891536faa0124a236a6350e94585cd89a66977290ab2d",
+      "is_security": true,
+      "rule_id": "js/path-injection",
+      "scanner": "codeql-javascript",
       "severity": "HIGH"
     },
     {
@@ -4762,6 +4986,14 @@
     },
     {
       "count": 1,
+      "id": "c63f1cdc22026c4133a514fbeb8432ed31fe0f29a79a33be9bb0654c50bec128",
+      "is_security": true,
+      "rule_id": "js/stack-trace-exposure",
+      "scanner": "codeql-javascript",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
       "id": "c678dbc30a6321957b6bc274a6fb061279c2ec21f7f95db2ce5f626a38e619bc",
       "is_security": true,
       "rule_id": "generic-api-key",
@@ -4818,6 +5050,14 @@
     },
     {
       "count": 1,
+      "id": "c7b62dd72c0ed36ddfa37223ffa0cd12266a0cc2a68098a72619e4a3d45dab01",
+      "is_security": true,
+      "rule_id": "js/stack-trace-exposure",
+      "scanner": "codeql-javascript",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
       "id": "c7df2dd3878f355a65316c1346ae8420b130f71ff0b4e99694c32fa0f1d43790",
       "is_security": true,
       "rule_id": "CKV_AWS_338",
@@ -4854,6 +5094,14 @@
       "is_security": true,
       "rule_id": "generic-api-key",
       "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "c9a5ac565793a42c460215143111c77b6a682db2d2fe70c09ca5f6108808fed6",
+      "is_security": true,
+      "rule_id": "js/path-injection",
+      "scanner": "codeql-javascript",
       "severity": "HIGH"
     },
     {
@@ -4942,6 +5190,14 @@
       "is_security": true,
       "rule_id": "generic-api-key",
       "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "cba23245d2e43ffe4046d49a0c2b42c1173abc476654726bcb7d59b10e0c0e66",
+      "is_security": true,
+      "rule_id": "js/path-injection",
+      "scanner": "codeql-javascript",
       "severity": "HIGH"
     },
     {
@@ -5047,6 +5303,14 @@
       "rule_id": "package_managers.npm.npm-missing-minimum-release-age.npm-missing-minimum-release-age",
       "scanner": "semgrep",
       "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "cf079a19f3ca3c47e3f0abdef918129c4a695133cc26aa8ad8e757b04e026ac5",
+      "is_security": true,
+      "rule_id": "js/sql-injection",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
     },
     {
       "count": 1,
@@ -5234,6 +5498,14 @@
     },
     {
       "count": 1,
+      "id": "d65f37829b6b668b07f997f99af08597dec56911f6df7fafa6eb0220c0f806dd",
+      "is_security": true,
+      "rule_id": "js/sql-injection",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
       "id": "d78348dea12c2651d23270ef74874b0c7b6f15e85f19540c585c543ff24a23f9",
       "is_security": true,
       "rule_id": "js/missing-rate-limiting",
@@ -5287,6 +5559,22 @@
       "rule_id": "ajinabraham.njsscan.crypto.crypto_node.node_insecure_random_generator",
       "scanner": "semgrep",
       "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "d8339fe39677a94071b3f4fb2c17df32984969edfddee8b8cf6f2f40e10f08c0",
+      "is_security": true,
+      "rule_id": "js/remote-property-injection",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "d83417d0dcb84a3eafa98940dc279bcfc082a397ef5ca68dd954c864b009a6b3",
+      "is_security": true,
+      "rule_id": "js/path-injection",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
     },
     {
       "count": 1,
@@ -5730,6 +6018,14 @@
     },
     {
       "count": 1,
+      "id": "ea750d525aec0744dbb1a32f3cfeaa3214af682d01199a694258ffe09e9b52e4",
+      "is_security": true,
+      "rule_id": "js/prototype-polluting-assignment",
+      "scanner": "codeql-javascript",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
       "id": "ea7561317c19e51e791ec80a066c52a0e03c1e34a78687673149af8a4d6b2ff5",
       "is_security": true,
       "rule_id": "CVE-2017-18214",
@@ -5767,6 +6063,14 @@
       "rule_id": "CVE-2026-115456",
       "scanner": "trivy-image",
       "severity": "LOW"
+    },
+    {
+      "count": 1,
+      "id": "ec75920b0fe077ec850e70e17bb8e14ba6f6f4ea47e6f6f1a516f399828cf7ab",
+      "is_security": true,
+      "rule_id": "js/insufficient-password-hash",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
     },
     {
       "count": 1,
@@ -5866,6 +6170,14 @@
     },
     {
       "count": 1,
+      "id": "f2e4bc0abb006115d9c6a2ab59b1b277e95e6a3a1c28620a33b4179555ed6d09",
+      "is_security": true,
+      "rule_id": "js/remote-property-injection",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
       "id": "f316a27db7229ec9ba4e418fd98b63ef457ce88bdf29fd05664e55a833176e1e",
       "is_security": true,
       "rule_id": "jwt",
@@ -5926,6 +6238,14 @@
       "is_security": true,
       "rule_id": "generic-api-key",
       "scanner": "gitleaks",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
+      "id": "f73410d1b0f7ed294fde08d1d3de6592701acd851cbf3ef79d05831dcffa4b3d",
+      "is_security": true,
+      "rule_id": "js/sql-injection",
+      "scanner": "codeql-javascript",
       "severity": "HIGH"
     },
     {
@@ -6202,6 +6522,22 @@
     },
     {
       "count": 1,
+      "id": "fe6667849a5966e855dca1dc9782e507ba5038d7be5962dbbb8e141b67d2c758",
+      "is_security": true,
+      "rule_id": "js/server-side-unvalidated-url-redirection",
+      "scanner": "codeql-javascript",
+      "severity": "MEDIUM"
+    },
+    {
+      "count": 1,
+      "id": "fea4012a0143baddb11f8d8c3a70f45a17b2c8d3ca9356666c02b472b7cbe3ed",
+      "is_security": true,
+      "rule_id": "js/sql-injection",
+      "scanner": "codeql-javascript",
+      "severity": "HIGH"
+    },
+    {
+      "count": 1,
       "id": "fec03fb81aebef50e6cd868b244a814adfa7cf911a473cf02a66a6f268a57236",
       "is_security": true,
       "rule_id": "generic-api-key",
@@ -6263,7 +6599,7 @@
   },
   "summary": {
     "duplicate_findings": 13,
-    "total_findings": 793,
-    "unique_findings": 780
+    "total_findings": 835,
+    "unique_findings": 822
   }
 }
