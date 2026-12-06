@@ -43,13 +43,17 @@ jobs:
         run: npm run test:server
 
   build:
+    # Keep the existing required check name for branch protection.
     name: Build & push image
     needs: test
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     permissions:
       contents: read
-      packages: write
+    outputs:
+      image_id: ${{ steps.export.outputs.image_id }}
+      archive_sha256: ${{ steps.export.outputs.archive_sha256 }}
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -57,32 +61,41 @@ jobs:
 
       - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
 
-      - name: Log in to GHCR
-        if: github.event_name != 'pull_request'
-        uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
-        with:
-          registry: ghcr.io
-          username: ${{ github.actor }}
-          password: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Image metadata
-        id: meta
-        uses: docker/metadata-action@dc802804100637a589fabce1cb79ff13a1411302 # v6.2.0
-        with:
-          images: ${{ env.IMAGE }}
-          tags: |
-            type=sha,format=long
-            type=raw,value=latest,enable={{is_default_branch}}
-
-      - name: Build (and push on master)
+      - name: Build image once
         uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
         with:
           context: .
-          push: ${{ github.event_name != 'pull_request' }}
-          tags: ${{ steps.meta.outputs.tags }}
-          labels: ${{ steps.meta.outputs.labels }}
+          platforms: linux/amd64
+          load: true
+          push: false
+          tags: local/juice-shop:ci
           cache-from: type=gha
           cache-to: type=gha,mode=max
+
+      - name: Export image and integrity metadata
+        id: export
+        run: |
+          set -euo pipefail
+          mkdir -p image-artifact
+          docker image inspect local/juice-shop:ci --format '{{.Id}}' > image-artifact/image-id.txt
+          docker save local/juice-shop:ci | gzip -1 > image-artifact/image.tar.gz
+          cd image-artifact
+          sha256sum image.tar.gz image-id.txt > SHA256SUMS
+          echo "image_id=$(cat image-id.txt)" >> "$GITHUB_OUTPUT"
+          echo "archive_sha256=$(sha256sum image.tar.gz | cut -d ' ' -f 1)" >> "$GITHUB_OUTPUT"
+          cat image-id.txt
+          cat SHA256SUMS
+          ls -lh
+
+      - name: Save built image
+        id: upload
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: docker-image
+          path: image-artifact/
+          retention-days: 3
+          compression-level: 0
+          if-no-files-found: error
 
   secrets:
     name: Secrets scan (Gitleaks)
@@ -409,16 +422,29 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
-
-      - name: Build image locally (from cache)
-        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
+      - name: Download built image
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
-          context: .
-          load: true
-          push: false
-          tags: local/juice-shop:scan
-          cache-from: type=gha
+          artifact-ids: ${{ needs.build.outputs.artifact_id }}
+          path: image-artifact
+
+      - name: Verify and load built image
+        env:
+          EXPECTED_IMAGE_ID: ${{ needs.build.outputs.image_id }}
+          EXPECTED_ARCHIVE_SHA256: ${{ needs.build.outputs.archive_sha256 }}
+        run: |
+          set -euo pipefail
+          cd image-artifact
+          [[ "$EXPECTED_ARCHIVE_SHA256" =~ ^[a-f0-9]{64}$ ]]
+          [[ "$EXPECTED_IMAGE_ID" =~ ^sha256:[a-f0-9]{64}$ ]]
+          echo "$EXPECTED_ARCHIVE_SHA256  image.tar.gz" | sha256sum --check
+          sha256sum --check SHA256SUMS
+          test "$(cat image-id.txt)" = "$EXPECTED_IMAGE_ID"
+          docker load --input image.tar.gz
+          actual_id=$(docker image inspect local/juice-shop:ci --format '{{.Id}}')
+          test "$EXPECTED_IMAGE_ID" = "$actual_id"
+          echo "Verified archive SHA256: $EXPECTED_ARCHIVE_SHA256"
+          echo "Verified image ID: $actual_id"
 
       - name: Install Trivy (checksum verified)
         run: |
@@ -427,10 +453,10 @@ jobs:
           tar -xzf trivy.tar.gz trivy
 
       - name: Image scan (SARIF)
-        run: ./trivy image --scanners vuln --format sarif --output trivy-image.sarif local/juice-shop:scan
+        run: ./trivy image --scanners vuln --format sarif --output trivy-image.sarif local/juice-shop:ci
 
       - name: Summary (High/Critical)
-        run: ./trivy image --scanners vuln --severity HIGH,CRITICAL --format table local/juice-shop:scan
+        run: ./trivy image --scanners vuln --severity HIGH,CRITICAL --format table local/juice-shop:ci
 
       - name: Upload to GitHub Code Scanning
         if: always()
@@ -448,9 +474,62 @@ jobs:
           retention-days: 30
           if-no-files-found: error
 
+  publish:
+    name: Publish image to GHCR
+    needs: [build, security-gateway]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - name: Download verified image
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          artifact-ids: ${{ needs.build.outputs.artifact_id }}
+          path: image-artifact
+
+      - name: Verify and load image
+        env:
+          EXPECTED_IMAGE_ID: ${{ needs.build.outputs.image_id }}
+          EXPECTED_ARCHIVE_SHA256: ${{ needs.build.outputs.archive_sha256 }}
+        run: |
+          set -euo pipefail
+          cd image-artifact
+          [[ "$EXPECTED_ARCHIVE_SHA256" =~ ^[a-f0-9]{64}$ ]]
+          [[ "$EXPECTED_IMAGE_ID" =~ ^sha256:[a-f0-9]{64}$ ]]
+          echo "$EXPECTED_ARCHIVE_SHA256  image.tar.gz" | sha256sum --check
+          sha256sum --check SHA256SUMS
+          test "$(cat image-id.txt)" = "$EXPECTED_IMAGE_ID"
+          docker load --input image.tar.gz
+          actual_id=$(docker image inspect local/juice-shop:ci --format '{{.Id}}')
+          test "$EXPECTED_IMAGE_ID" = "$actual_id"
+          echo "Verified archive SHA256: $EXPECTED_ARCHIVE_SHA256"
+          echo "Verified image ID: $actual_id"
+
+      - name: Log in to GHCR
+        uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish verified image
+        run: |
+          docker tag local/juice-shop:ci "${IMAGE}:sha-${GITHUB_SHA}"
+          docker push "${IMAGE}:sha-${GITHUB_SHA}"
+          docker tag local/juice-shop:ci "${IMAGE}:latest"
+          docker push "${IMAGE}:latest"
+
+      - name: Record published image identity
+        run: |
+          docker image inspect "${IMAGE}:sha-${GITHUB_SHA}" --format '{{.Id}}'
+          docker image inspect "${IMAGE}:sha-${GITHUB_SHA}" --format '{{json .RepoDigests}}'
+
   deploy:
     name: Deploy to production
-    needs: [build, image-scan, security-gateway]
+    needs: [security-gateway, publish]
     if: github.event_name == 'push' && github.ref == 'refs/heads/master'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
@@ -499,20 +578,33 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
-
-      - name: Build image from cache
-        uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
+      - name: Download built image
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
-          context: .
-          load: true
-          push: false
-          tags: juice-shop:dast
-          cache-from: type=gha
+          artifact-ids: ${{ needs.build.outputs.artifact_id }}
+          path: image-artifact
+
+      - name: Verify and load built image
+        env:
+          EXPECTED_IMAGE_ID: ${{ needs.build.outputs.image_id }}
+          EXPECTED_ARCHIVE_SHA256: ${{ needs.build.outputs.archive_sha256 }}
+        run: |
+          set -euo pipefail
+          cd image-artifact
+          [[ "$EXPECTED_ARCHIVE_SHA256" =~ ^[a-f0-9]{64}$ ]]
+          [[ "$EXPECTED_IMAGE_ID" =~ ^sha256:[a-f0-9]{64}$ ]]
+          echo "$EXPECTED_ARCHIVE_SHA256  image.tar.gz" | sha256sum --check
+          sha256sum --check SHA256SUMS
+          test "$(cat image-id.txt)" = "$EXPECTED_IMAGE_ID"
+          docker load --input image.tar.gz
+          actual_id=$(docker image inspect local/juice-shop:ci --format '{{.Id}}')
+          test "$EXPECTED_IMAGE_ID" = "$actual_id"
+          echo "Verified archive SHA256: $EXPECTED_ARCHIVE_SHA256"
+          echo "Verified image ID: $actual_id"
 
       - name: Start application
         run: |
-          docker run -d --name app -p 127.0.0.1:3000:3000 juice-shop:dast
+          docker run -d --name app -p 127.0.0.1:3000:3000 local/juice-shop:ci
           curl -fsS -o /dev/null --retry 30 --retry-delay 2 --retry-all-errors http://127.0.0.1:3000
 
       - name: ZAP baseline scan
