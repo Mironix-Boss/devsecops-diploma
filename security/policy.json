@@ -7,7 +7,7 @@
     "enabled": true,
     "scope": "educational-environment-only",
     "reason": "OWASP Juice Shop is intentionally vulnerable",
-    "expires_on": "2026-12-09"
+    "expires_on": "2027-02-01"
   },
   "block_new_unknown_severity": true,
   "block_severity_escalation": true,
