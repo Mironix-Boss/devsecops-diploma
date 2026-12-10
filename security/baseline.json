@@ -946,6 +946,14 @@
     },
     {
       "count": 1,
+      "id": "271d4b8d4b36ce61ec5403ab3d246baac06dd55380d50a9efc4e1983c8301de9",
+      "is_security": true,
+      "rule_id": "CVE-2026-146838",
+      "scanner": "trivy-image",
+      "severity": "UNKNOWN"
+    },
+    {
+      "count": 1,
       "id": "27334b4d4351ebca629b5313261899e4313fddbc2db91b9c24995d6803760376",
       "is_security": true,
       "rule_id": "ajinabraham.njsscan.database.nosql_injection.node_nosqli_js_injection",
@@ -4226,6 +4234,14 @@
     },
     {
       "count": 1,
+      "id": "a27bebc27ebf93f32d810a5c640a52c9371b22aa252e0292a4612e288eab7bfe",
+      "is_security": true,
+      "rule_id": "CVE-2026-145112",
+      "scanner": "trivy-image",
+      "severity": "UNKNOWN"
+    },
+    {
+      "count": 1,
       "id": "a2a88bf592e693f207b747c8ce272aefa1a4850ebad7740d2e698db32430a854",
       "is_security": true,
       "rule_id": "CVE-2026-113661",
@@ -6154,6 +6170,14 @@
     },
     {
       "count": 1,
+      "id": "f165141c6224eb03958b158566e60e31e6ead02b53f7671a687362c64ed7b714",
+      "is_security": true,
+      "rule_id": "CVE-2026-146837",
+      "scanner": "trivy-image",
+      "severity": "UNKNOWN"
+    },
+    {
+      "count": 1,
       "id": "f21189fc5319ab4978db4d23c31aef7984b63a9cae97e91b7df8adf39c2bd162",
       "is_security": true,
       "rule_id": "CVE-2026-125709",
@@ -6599,7 +6623,7 @@
   },
   "summary": {
     "duplicate_findings": 13,
-    "total_findings": 835,
-    "unique_findings": 822
+    "total_findings": 838,
+    "unique_findings": 825
   }
 }
