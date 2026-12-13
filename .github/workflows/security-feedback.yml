@@ -1,0 +1,149 @@
+name: Security Gateway Feedback
+
+on:
+  workflow_run:
+    workflows: ["CI/CD"]
+    types: [completed]
+
+permissions: {}
+
+jobs:
+  feedback:
+    name: Publish Security Gateway feedback
+    if: github.event.workflow_run.event == 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+
+    permissions:
+      actions: read
+      pull-requests: write
+
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RUN_ID: ${{ github.event.workflow_run.id }}
+      REPOSITORY: ${{ github.repository }}
+
+    steps:
+      - name: Publish or update PR comment
+        shell: bash
+        run: |
+          python3 - <<'PYTHON'
+          import json
+          import os
+          import subprocess
+
+          repo = os.environ["REPOSITORY"]
+          run_id = int(os.environ["RUN_ID"])
+
+          def api(path, *args):
+              output = subprocess.check_output(
+                  ["gh", "api", path, *args],
+                  text=True,
+              )
+              return json.loads(output)
+
+          run = api(f"repos/{repo}/actions/runs/{run_id}")
+
+          if (
+              run["event"] != "pull_request"
+              or run["name"] != "CI/CD"
+              or run["status"] != "completed"
+              or run["repository"]["full_name"] != repo
+          ):
+              raise SystemExit("Unexpected workflow run")
+
+          if len(run["pull_requests"]) != 1:
+              print("No unambiguous PR association; skipping")
+              raise SystemExit(0)
+
+          number = int(run["pull_requests"][0]["number"])
+          pr = api(f"repos/{repo}/pulls/{number}")
+
+          if (
+              pr["state"] != "open"
+              or pr["base"]["ref"] != "master"
+              or pr["base"]["repo"]["full_name"] != repo
+              or pr["head"]["sha"] != run["head_sha"]
+          ):
+              print("PR closed, outdated or outside scope")
+              raise SystemExit(0)
+
+          pages = api(
+              f"repos/{repo}/actions/runs/{run_id}/attempts/"
+              f"{int(run['run_attempt'])}/jobs?per_page=100",
+              "--paginate", "--slurp",
+          )
+
+          jobs = [
+              job
+              for page in pages
+              for job in page["jobs"]
+              if job["name"] == "Security Gateway"
+          ]
+
+          decision = "UNAVAILABLE"
+
+          if len(jobs) == 1:
+              conclusion = jobs[0]["conclusion"]
+
+              if conclusion == "success":
+                  decision = "PASS"
+              elif conclusion == "failure":
+                  decision = "FAIL"
+
+          marker = "<!-- security-gateway-feedback -->"
+          url = f"https://github.com/{repo}/actions/runs/{run_id}"
+
+          body = "\n".join([
+              marker,
+              "## Security Gateway Feedback",
+              "",
+              f"**Decision: {decision}**",
+              "",
+              f"Commit: `{run['head_sha']}`",
+              "",
+              f"[CI/CD results and remediation artifacts]({url})",
+              "",
+              "Review the `security-remediation` artifact "
+              "and Security Gateway job summary.",
+              "",
+              "FAIL may indicate policy violations or "
+              "unsuccessful security checks.",
+              "",
+              "PASS does not mean the application "
+              "is vulnerability-free.",
+          ])
+
+          pages = api(
+              f"repos/{repo}/issues/{number}/comments?per_page=100",
+              "--paginate", "--slurp",
+          )
+
+          existing = next(
+              (
+                  comment
+                  for page in pages
+                  for comment in page
+                  if comment["user"]["login"] == "github-actions[bot]"
+                  and comment["body"].startswith(marker)
+              ),
+              None,
+          )
+
+          if existing:
+              comment_id = int(existing["id"])
+
+              api(
+                  f"repos/{repo}/issues/comments/{comment_id}",
+                  "--method", "PATCH",
+                  "-f", f"body={body}",
+              )
+              print("Feedback updated")
+          else:
+              api(
+                  f"repos/{repo}/issues/{number}/comments",
+                  "--method", "POST",
+                  "-f", f"body={body}",
+              )
+              print("Feedback published")
+          PYTHON

@@ -762,3 +762,21 @@ jobs:
           path: ${{ env.GATEWAY_DIR }}/gateway-result.json
           retention-days: 30
           if-no-files-found: warn
+
+      - name: Generate Security Gateway feedback
+        if: ${{ always() && env.GATEWAY_DIR != '' }}
+        run: |
+          python3.12 -B scripts/security_feedback.py \
+            --result "$GATEWAY_DIR/gateway-result.json" \
+            --output "$GATEWAY_DIR/remediation.md"
+
+          cat "$GATEWAY_DIR/remediation.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Save remediation recommendations
+        if: ${{ always() && env.GATEWAY_DIR != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: security-remediation
+          path: ${{ env.GATEWAY_DIR }}/remediation.md
+          retention-days: 30
+          if-no-files-found: warn
