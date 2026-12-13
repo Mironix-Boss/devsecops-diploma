@@ -314,6 +314,14 @@
     },
     {
       "count": 1,
+      "id": "0bc62b46bf9bb0d584b493bf3f53ad92102606121bca7bce74e5cd20aeb35183",
+      "is_security": true,
+      "rule_id": "CVE-2026-148716",
+      "scanner": "trivy-image",
+      "severity": "UNKNOWN"
+    },
+    {
+      "count": 1,
       "id": "0d139297ac674659508a56181084bb92bf4d56fd77dcdf8ffdd06a44ab714708",
       "is_security": true,
       "rule_id": "CVE-2022-23541",
@@ -6623,7 +6631,7 @@
   },
   "summary": {
     "duplicate_findings": 13,
-    "total_findings": 838,
-    "unique_findings": 825
+    "total_findings": 839,
+    "unique_findings": 826
   }
 }
