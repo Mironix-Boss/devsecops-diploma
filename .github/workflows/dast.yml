@@ -80,6 +80,8 @@ jobs:
     env:
       NUCLEI_VERSION: 3.11.1
       NUCLEI_SHA256: ea63d4ae232808cd7c6bc00d0142428e231fab59dae01042246097d195835ab6
+      NUCLEI_TEMPLATES_VERSION: v10.5.4
+      NUCLEI_TEMPLATES_COMMIT: e7a2f7f0267cc447568b0463bf398a85685e6793
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -108,15 +110,23 @@ jobs:
           unzip -q nuclei.zip nuclei -d "$RUNNER_TEMP"
           "$RUNNER_TEMP/nuclei" -version
 
-      - name: Update Nuclei templates
+      - name: Install Nuclei templates (verified)
         run: |
-          "$RUNNER_TEMP/nuclei" -update-templates
-          "$RUNNER_TEMP/nuclei" -templates-version
+          set -euo pipefail
+          git clone --depth 1 --branch "$NUCLEI_TEMPLATES_VERSION" https://github.com/projectdiscovery/nuclei-templates.git "$RUNNER_TEMP/nuclei-templates"
+          ACTUAL_COMMIT=$(git -C "$RUNNER_TEMP/nuclei-templates" rev-parse HEAD)
+          test "$ACTUAL_COMMIT" = "$NUCLEI_TEMPLATES_COMMIT"
+          TEMPLATE_COUNT=$(find "$RUNNER_TEMP/nuclei-templates" -type f -name "*.yaml" | wc -l)
+          test "$TEMPLATE_COUNT" -gt 0
+          echo "Templates version: $NUCLEI_TEMPLATES_VERSION"
+          echo "Templates commit: $ACTUAL_COMMIT"
+          echo "YAML files: $TEMPLATE_COUNT"
 
       - name: Nuclei scan
         run: |
           mkdir -p nuclei
           "$RUNNER_TEMP/nuclei" -u http://127.0.0.1:3000 \
+            -t "$RUNNER_TEMP/nuclei-templates" -duc \
             -severity low,medium,high,critical \
             -exclude-tags dos,fuzz,intrusive \
             -no-interactsh -rate-limit 50 -stats -silent \
