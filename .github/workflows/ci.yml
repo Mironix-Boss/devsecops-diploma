@@ -190,6 +190,9 @@ jobs:
       - name: Install Semgrep
         run: pipx install "semgrep==${SEMGREP_VERSION}"
 
+      - name: Test local Semgrep rules
+        run: python3.12 -B scripts/test_semgrep_local_rules.py
+
       - name: Verify vendored Three.js integrity
         run: |
           echo "bedef136bc693b8db072a75691de1970e326d00a54eea514b3605c1e1018afc5  frontend/src/assets/private/three.js" | sha256sum --check
@@ -204,16 +207,22 @@ jobs:
             --config p/owasp-top-ten \
             --config p/smart-contracts \
             --config p/python \
+            --config security/semgrep-local-rules.yml \
             --metrics=off \
             --strict \
             --timeout 30 \
             --exclude frontend/src/assets/private/three.js \
-            --sarif --output semgrep.sarif || status=$?
+            --sarif --output semgrep.sarif \
+            --json-output "$RUNNER_TEMP/semgrep-scan.json" || status=$?
 
           python3.12 -B scripts/check_semgrep_diagnostics.py \
             --report semgrep.sarif \
             --policy security/semgrep-diagnostics.json \
             --exit-code "$status"
+
+          python3.12 -B scripts/check_semgrep_coverage.py \
+            --report "$RUNNER_TEMP/semgrep-scan.json" \
+            --output semgrep-coverage.json
 
       - name: Upload to GitHub Code Scanning
         if: always()
@@ -227,7 +236,9 @@ jobs:
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: semgrep-report
-          path: semgrep.sarif
+          path: |
+            semgrep.sarif
+            semgrep-coverage.json
           retention-days: 30
           if-no-files-found: error
 

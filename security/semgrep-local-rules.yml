@@ -1,0 +1,108 @@
+rules:
+  - id: diploma-html-http-script
+    languages: [regex]
+    severity: WARNING
+    message: Review script loading over HTTP; use HTTPS and trusted sources.
+    paths:
+      include: ['*.html']
+    pattern-regex: >-
+      (?i)<script\b[^<>]*\ssrc\s*=\s*["\x27]?http://
+    metadata:
+      category: security
+      technology: [html]
+      cwe: ['CWE-319: Cleartext Transmission of Sensitive Information']
+      confidence: MEDIUM
+      likelihood: MEDIUM
+      impact: MEDIUM
+      subcategory: [audit]
+      references: ['https://developer.mozilla.org/en-US/docs/Web/Security/Mixed_content']
+
+  - id: diploma-angular-html-binding
+    languages: [regex]
+    severity: WARNING
+    message: Review the HTML binding and data origin; verify Angular sanitization is not bypassed.
+    paths:
+      include: ['*.html']
+    pattern-regex: >-
+      (?i)(?:\[(?:innerHTML|outerHTML)\]|bind-(?:innerHTML|outerHTML))\s*=
+    metadata:
+      category: security
+      technology: [angular]
+      cwe: ['CWE-79: Cross-site Scripting']
+      confidence: MEDIUM
+      likelihood: MEDIUM
+      impact: MEDIUM
+      subcategory: [audit]
+      references: ['https://angular.dev/best-practices/security']
+
+  - id: diploma-styles-http-resource
+    languages: [regex]
+    severity: WARNING
+    message: Review cleartext resource URLs in stylesheets; prefer HTTPS.
+    paths:
+      include: ['*.css', '*.scss']
+    pattern-regex: >-
+      (?i)(?:url\(\s*["\x27]?|@import\s+["\x27])http://
+    metadata:
+      category: security
+      technology: [css, scss]
+      cwe: ['CWE-319: Cleartext Transmission of Sensitive Information']
+      confidence: MEDIUM
+      likelihood: MEDIUM
+      impact: MEDIUM
+      subcategory: [audit]
+      references: ['https://developer.mozilla.org/en-US/docs/Web/Security/Mixed_content']
+
+  - id: diploma-pug-unescaped-output
+    languages: [regex]
+    severity: WARNING
+    message: Review unescaped Pug output; use escaped output for untrusted data.
+    paths:
+      include: ['*.pug']
+    pattern-regex: >-
+      (?m)^[ \t]*(?:[a-zA-Z][\w-]*[.#\w-]*(?:\([^\r\n)]*\))?[ \t]*)?!=(?!=)[ \t]*\S+|!\{[^}\r\n]+\}
+    metadata:
+      category: security
+      technology: [pug]
+      cwe: ['CWE-79: Cross-site Scripting']
+      confidence: MEDIUM
+      likelihood: MEDIUM
+      impact: MEDIUM
+      subcategory: [audit]
+      references: ['https://pugjs.org/language/code.html']
+
+  - id: diploma-handlebars-unescaped-output
+    languages: [regex]
+    severity: WARNING
+    message: Review unescaped Handlebars output; use escaped output for untrusted data.
+    paths:
+      include: ['*.hbs']
+    pattern-regex: >-
+      \{\{\{(?!\{)[^}]+\}\}\}|\{\{&\s*[^}]+\}\}
+    metadata:
+      category: security
+      technology: [handlebars]
+      cwe: ['CWE-79: Cross-site Scripting']
+      confidence: MEDIUM
+      likelihood: MEDIUM
+      impact: MEDIUM
+      subcategory: [audit]
+      references: ['https://handlebarsjs.com/guide/expressions.html']
+
+  - id: diploma-solidity-tx-origin
+    languages: [regex]
+    severity: WARNING
+    message: Review tx.origin usage; avoid using it for authorization.
+    paths:
+      include: ['*.sol']
+    pattern-regex: >-
+      \btx\s*\.\s*origin\b
+    metadata:
+      category: security
+      technology: [solidity]
+      cwe: ['CWE-287: Improper Authentication']
+      confidence: MEDIUM
+      likelihood: MEDIUM
+      impact: MEDIUM
+      subcategory: [audit]
+      references: ['https://docs.soliditylang.org/en/latest/security-considerations.html#tx-origin']
